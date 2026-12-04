@@ -14,16 +14,15 @@
 #include "Matrix.h"
 #include "PhysValue.h"
 
-// ============================================================================
-// 1. Структура результата
-// ============================================================================
+
+// Структура результата и вывод 
 template <typename UnitX, typename UnitY>
 struct LinearFitResult {
     using UnitK = typename decltype(au::QuantityD<UnitY>{} / au::QuantityD<UnitX>{})::Unit;
     using UnitB = UnitY;
 
-    PhysValue<UnitK> k;
-    PhysValue<UnitB> b;
+    PhysValue<UnitK> k;  // коэффицент наклона 
+    PhysValue<UnitB> b;  // свободный член 
     double chi_squared = 0;
     int degrees_of_freedom = 0;
     double reduced_chi_squared = 0;
@@ -38,21 +37,19 @@ struct LinearFitResult {
         std::cout << "b = " << b << "\n";
         std::cout << "χ² = " << chi_squared << ", df = " << degrees_of_freedom 
                   << ", χ²/df = " << reduced_chi_squared << "\n";
-        if (isGoodFit()) std::cout << "✓ Модель адекватна данным\n";
-        else std::cout << "✗ Плохое соответствие\n";
+        if (isGoodFit()) std::cout << "Модель адекватна данным\n";
+        else std::cout << "Плохое соответствие\n";
         std::cout << "================================\n";
     }
 };
 
-// ============================================================================
-// 2. Внутренняя математика (namespace detail)
-// ============================================================================
+// Внутренняя математика (namespace detail)
 namespace detail { 
 
 struct LinearError {
-    static constexpr bool ComputesJacobian = false;
-    
-    // ДЕЛАЕМ СТАТИЧЕСКИМИ, чтобы lsqcpp их видел при создании по умолчанию
+    static constexpr bool ComputesJacobian = false; // чтобы решал  численно 
+
+    // inline позволяет определить статические поля прямо внутри структуры и иметь единый экземпляр на всю программу. Это нужно потому, что lsqcpp::LevenbergMarquardtX создаёт/использует функтор через конструктор по умолчанию без передачи параметров в конструктор.
     inline static std::vector<double> x;
     inline static std::vector<double> y;
     inline static std::vector<double> sy;
@@ -62,7 +59,7 @@ struct LinearError {
         fval.resize(x.size());
         for (size_t i = 0; i < x.size(); ++i) {
             double y_pred = xval(0) * x[i] + xval(1);
-            fval(i) = sy.empty() ? (y[i] - y_pred) : (y[i] - y_pred) / sy[i];
+            fval(i) = sy.empty() ? (y[i] - y_pred) : (y[i] - y_pred) / sy[i];  // взвешенный мнк считается если погрешность не 0
         }
     }
 };
@@ -78,10 +75,10 @@ LinearFitResult<UX, UY> wrapLSQ(const std::vector<double>& x_in, const std::vect
     lsqcpp::LevenbergMarquardtX<double, LinearError> opt;
     
     Eigen::VectorXd guess(2);
-    guess << 1.0, 0.0; 
+    guess << 1.0, 0.0;  // начальное приближение ( можно менять )
 
     // 3. Запускаем
-    auto res = opt.minimize(guess);
+    auto res = opt.minimize(guess); // градиентный спуск + 
 
     double chi2 = res.fval.squaredNorm();
     int dof = x_in.size() - 2;
