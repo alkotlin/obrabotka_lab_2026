@@ -1,3 +1,6 @@
 [submodule "external/OpenXLSX"]
 	path = external/OpenXLSX
 	url = https://github.com/troldal/OpenXLSX.git
+[submodule "external/eigen"]
+	path = external/eigen
+	url = https://gitlab.com/libeigen/eigen.git
