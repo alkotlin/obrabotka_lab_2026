@@ -9,11 +9,22 @@
 template <typename Unit>
 class PhysValue {
 private:
-    PhysValue() = delete; // у каждого au::QuantityD есть шаблонный параметр, известный на этапе компиляции
 
 public:
+    // PhysValue() = delete; // у каждого au::QuantityD есть шаблонный параметр, известный на этапе компиляции
+        // Разрешаем создание пустого объекта (с нулевыми значениями)
+
+    // Разрешаем создание пустого объекта (с нулевыми значениями) внутри Row существует  вызов такого конструктора 
+    // Теперь при создании std::array<PhysValue, N> каждый элемент автоматически получает нулевые значение и нулевую погрешность.
+    PhysValue() 
+        : value(au::QuantityMaker<Unit>{}(0.0)), 
+          error(au::QuantityMaker<Unit>{}(0.0)) 
+    {}
+
     au::QuantityD<Unit> value;
     au::QuantityD<Unit> error;
+        PhysValue(au::QuantityD<Unit> value, au::QuantityD<Unit> error) 
+        : value(value), error(error) {}
 
     PhysValue(const PhysValue&)                = default;
     PhysValue(PhysValue&&) noexcept            = default;
@@ -31,14 +42,14 @@ public:
     PhysValue<Unit>& operator+=(const PhysValue<Unit>& other)
     {
         value += other.value;
-        error = au::sqrt(au::pow<2>(error) + au::pow<2>(other.error));
+        error = au::sqrt(error * error + other.error * other.error);
         return *this;
     }
 
     PhysValue<Unit>& operator-=(const PhysValue<Unit>& other)
     {
         value -= other.value;
-        error = au::sqrt(au::pow<2>(error) + au::pow<2>(other.error));
+        error = au::sqrt(error * error + other.error * other.error);
         return *this;
     }
 
@@ -60,8 +71,14 @@ public:
     auto operator*(const PhysValue<Unit2>& other) const
     {
         auto new_value = value * other.value;
-        using NewUnit = typename decltype(new_value)::unit;
-        auto new_error = au::sqrt(au::pow<2>(other.value * error) + au::pow<2>(value * other.error));
+        
+        using NewUnit = typename decltype(new_value)::Unit;
+        auto term1 = other.value * error; // y * dx
+        auto term2 = value * other.error; // x * dy
+        
+        // Считаем погрешность: sqrt((y*dx)^2 + (x*dy)^2)
+        auto new_error = au::sqrt(term1 * term1 + term2 * term2);
+        
         return PhysValue<NewUnit>(new_value, new_error);
     }
 
@@ -79,11 +96,11 @@ public:
             throw std::domain_error("PhysValue: деление на ноль");
         }
         auto new_value = value / other.value;
-        using NewUnit = typename decltype(new_value)::unit;
-        auto new_error = au::sqrt(
-            au::pow<2>(error / other.value) +
-            au::pow<2>(new_value * (other.error / other.value))
-        );
+        using NewUnit = typename decltype(new_value)::Unit;         
+        auto term1 = error / other.value;
+        auto term2 = new_value * (other.error / other.value);
+        auto new_error = au::sqrt(term1 * term1 + term2 * term2); 
+        
         return PhysValue<NewUnit>(new_value, new_error);
     }
 
@@ -100,10 +117,11 @@ public:
     template <int Num, int Den = 1>
     auto pow() const
     {
-        static_assert(Den != 0, "Den must be nonzero");
+        static_assert(Den != 0, "must be nonzero");
 
-        auto new_value = au::pow<Num, Den>(value);
-        using NewUnit = typename decltype(new_value)::unit;
+        using NewUnit = decltype(au::pow<Num, Den>(Unit{}));
+        
+        auto new_value = au::QuantityD<NewUnit>(std::pow(value.in(Unit{}), static_cast<double>(Num) / Den));
 
         if (value.in(Unit{}) == 0.0) {
             return PhysValue<NewUnit>(new_value, au::QuantityD<NewUnit>::zero());
@@ -112,6 +130,7 @@ public:
         const double factor = std::abs(static_cast<double>(Num) / static_cast<double>(Den));
         auto relative_error = (error / value) * factor;
         auto new_error = au::abs(new_value * relative_error);
+        
         return PhysValue<NewUnit>(new_value, new_error);
     }
 };

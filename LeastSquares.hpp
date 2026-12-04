@@ -15,7 +15,7 @@
 #include "PhysValue.h"
 
 // ============================================================================
-// 1. Структура результата (без изменений)
+// 1. Структура результата
 // ============================================================================
 template <typename UnitX, typename UnitY>
 struct LinearFitResult {
@@ -45,24 +45,17 @@ struct LinearFitResult {
 };
 
 // ============================================================================
-// 2. Математика (исправленный функтор)
+// 2. Внутренняя математика (namespace detail)
 // ============================================================================
 namespace detail { 
 
-// Храним данные по значению (копии), чтобы избежать проблем с ссылками
 struct LinearError {
     static constexpr bool ComputesJacobian = false;
     
-    std::vector<double> x;
-    std::vector<double> y;
-    std::vector<double> sy;
-
-    // Конструктор по умолчанию (требуется библиотекой)
-    LinearError() = default;
-
-    // Конструктор с данными
-    LinearError(const std::vector<double>& x_, const std::vector<double>& y_, const std::vector<double>& sy_)
-        : x(x_), y(y_), sy(sy_) {}
+    // ДЕЛАЕМ СТАТИЧЕСКИМИ, чтобы lsqcpp их видел при создании по умолчанию
+    inline static std::vector<double> x;
+    inline static std::vector<double> y;
+    inline static std::vector<double> sy;
 
     template<typename Scalar, int Inputs, int Outputs>
     void operator()(const Eigen::Matrix<Scalar, Inputs, 1> &xval, Eigen::Matrix<Scalar, Outputs, 1> &fval) const {
@@ -75,31 +68,32 @@ struct LinearError {
 };
 
 template <typename UX, typename UY>
-LinearFitResult<UX, UY> wrapLSQ(const std::vector<double>& x, const std::vector<double>& y, const std::vector<double>& sy) {
-    // 1. Создаем функтор с данными
-    LinearError err(x, y, sy);
-    
-    // 2. Создаем оптимизатор, передавая тип функтора в шаблон
+LinearFitResult<UX, UY> wrapLSQ(const std::vector<double>& x_in, const std::vector<double>& y_in, const std::vector<double>& sy_in) {
+    // 1. Загружаем данные в статические поля структуры
+    LinearError::x = x_in;
+    LinearError::y = y_in;
+    LinearError::sy = sy_in;
+
+    // 2. Создаем оптимизатор
     lsqcpp::LevenbergMarquardtX<double, LinearError> opt;
     
-    // 3. Задаем начальное приближение
     Eigen::VectorXd guess(2);
     guess << 1.0, 0.0; 
 
-    // 4. Запускаем оптимизацию (только один аргумент!)
+    // 3. Запускаем
     auto res = opt.minimize(guess);
 
     double chi2 = res.fval.squaredNorm();
-    int dof = x.size() - 2;
+    int dof = x_in.size() - 2;
     double red_chi2 = (dof > 0) ? chi2 / dof : 0;
 
-    // 5. Считаем погрешности
-    Eigen::MatrixXd J(x.size(), 2);
-    Eigen::VectorXd W = Eigen::VectorXd::Ones(x.size());
-    for (size_t i = 0; i < x.size(); ++i) {
-        J(i, 0) = x[i]; 
+    // 4. Считаем погрешности
+    Eigen::MatrixXd J(x_in.size(), 2);
+    Eigen::VectorXd W = Eigen::VectorXd::Ones(x_in.size());
+    for (size_t i = 0; i < x_in.size(); ++i) {
+        J(i, 0) = x_in[i]; 
         J(i, 1) = 1.0;
-        if (!sy.empty()) W(i) = 1.0 / (sy[i] * sy[i]);
+        if (!sy_in.empty()) W(i) = 1.0 / (sy_in[i] * sy_in[i]);
     }
     
     Eigen::Matrix2d cov = Eigen::Matrix2d::Zero();
@@ -109,22 +103,27 @@ LinearFitResult<UX, UY> wrapLSQ(const std::vector<double>& x, const std::vector<
         cov = red_chi2 * JtWJ.inverse();
     }
     
-    // 6. Упаковываем результат
-    LinearFitResult<UX, UY> f;
-    f.k.value = au::QuantityMaker<typename LinearFitResult<UX, UY>::UnitK>{}(res.xval(0));
-    f.k.error = au::QuantityMaker<typename LinearFitResult<UX, UY>::UnitK>{}(std::sqrt(cov(0,0)));
-    f.b.value = au::QuantityMaker<UY>{}(res.xval(1));
-    f.b.error = au::QuantityMaker<UY>{}(std::sqrt(cov(1,1)));
-    f.chi_squared = chi2;
-    f.degrees_of_freedom = dof;
-    f.reduced_chi_squared = red_chi2;
+    using UnitK = typename LinearFitResult<UX, UY>::UnitK;
+    
+    PhysValue<UnitK> k_val(
+        au::QuantityMaker<UnitK>{}(res.xval(0)),
+        au::QuantityMaker<UnitK>{}(std::sqrt(cov(0,0)))
+    );
+    
+    PhysValue<UY> b_val(
+        au::QuantityMaker<UY>{}(res.xval(1)),
+        au::QuantityMaker<UY>{}(std::sqrt(cov(1,1)))
+    );
+
+    LinearFitResult<UX, UY> f{k_val, b_val, chi2, dof, red_chi2};
+    
     return f;
 }
 
-} // namespace detail
+} // <--- ЗДЕСЬ ЗАКРЫВАЕТСЯ namespace detail. ВСЁ, БОЛЬШЕ НИЧЕГО ВНУТРИ НЕГО НЕТ!
 
 // ============================================================================
-// 3. Публичные функции (API не меняется)
+// 3. Публичные функции (они находятся в глобальном пространстве имен)
 // ============================================================================
 
 template <typename UX, typename UY, std::size_t N>
@@ -150,8 +149,8 @@ LinearFitResult<UX, UY> fitWOLS(const Row<UX, N>& x, const Row<UY, N>& y) {
 
 template <typename UX, typename UY, std::size_t N>
 LinearFitResult<UX, UY> fitMatrix(const Matrix& m, size_t idx_x, size_t idx_y, bool weighted = false) {
-    auto row_x = std::dynamic_pointer_cast<const Row<UX, N>>(m[idx_x]);
-    auto row_y = std::dynamic_pointer_cast<const Row<UY, N>>(m[idx_y]);
+    auto* row_x = dynamic_cast<const Row<UX, N>*>(&m[idx_x]);
+    auto* row_y = dynamic_cast<const Row<UY, N>*>(&m[idx_y]);
 
     if (!row_x || !row_y) {
         throw std::runtime_error("Ошибка приведения типов в fitMatrix");

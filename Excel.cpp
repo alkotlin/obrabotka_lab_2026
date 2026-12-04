@@ -1,3 +1,4 @@
+#include <cstdint>
 #include <OpenXLSX.hpp>
 #include "au_all_units.hh"
 #include "Matrix.h"
@@ -51,13 +52,33 @@ Matrix ExcelEnterI(const std::string& path) {
         OpenXLSX::XLDocument doc;
         doc.open(path);
 
-        auto wks = doc.workbook().worksheet(1);
-
+        auto wks = doc.workbook().worksheet(doc.workbook().sheetNames().front());
         auto get = [&](std::size_t r, std::size_t c) -> double {
-            return wks.cell(r, c).value().get<double>();
+            try {
+                // Пытаемся прочитать как дробное число (double)
+                return wks.cell(r, c).value().get<double>();
+            } catch (...) {
+                try {
+                    // Если не вышло, пытаемся прочитать как целое число (int64_t)
+                    return static_cast<double>(wks.cell(r, c).value().get<int64_t>());
+                } catch (...) {
+                    try {
+                        // Если это текст, читаем как строку и конвертируем
+                        std::string s = wks.cell(r, c).value().get<std::string>();
+                        s.erase(std::remove(s.begin(), s.end(), ','), s.end()); // Убираем запятые (тысячи)
+                        return std::stod(s);
+                    } catch (...) {
+                        return 0.0; // Если вообще ничего не вышло
+                    }
+                }
+            }
         };
         auto getName = [&](std::size_t r, std::size_t c) -> std::string {
-            return wks.cell(r, c).value().get<std::string>();
+            try {
+                return wks.cell(r, c).value().get<std::string>();
+            } catch (...) {
+                return "Unknown";
+            }
         };
 
         Matrix m;
@@ -96,7 +117,7 @@ Matrix ExcelEnter(const std::string& path, std::size_t count = 0) {
         if (count == 0) {
         OpenXLSX::XLDocument doc;
         doc.open(path);
-        auto wks = doc.workbook().worksheet(1);
+        auto wks = doc.workbook().worksheet(doc.workbook().sheetNames().front());
         count = std::min({
             detectN(wks, 2, 1),
             detectN(wks, 2, 2),
