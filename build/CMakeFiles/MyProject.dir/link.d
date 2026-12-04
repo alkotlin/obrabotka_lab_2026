@@ -5,6 +5,12 @@ MyProject: \
   CMakeFiles/MyProject.dir/main.cpp.o \
   CMakeFiles/MyProject.dir/Excel.cpp.o \
   output/libOpenXLSXd.so.0.3.1 \
+  _deps/matplotplusplus-build/source/matplot/libmatplot.a \
+  /usr/lib/x86_64-linux-gnu/libz.so \
+  /usr/lib/x86_64-linux-gnu/libpng.so \
+  /usr/lib/x86_64-linux-gnu/libz.so \
+  /usr/lib/x86_64-linux-gnu/libpng.so \
+  _deps/matplotplusplus-build/source/3rd_party/libnodesoup.a \
   /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
   /lib/x86_64-linux-gnu/libm.so \
   /lib/x86_64-linux-gnu/libm.so \
@@ -44,6 +50,18 @@ CMakeFiles/MyProject.dir/main.cpp.o:
 CMakeFiles/MyProject.dir/Excel.cpp.o:
 
 output/libOpenXLSXd.so.0.3.1:
+
+_deps/matplotplusplus-build/source/matplot/libmatplot.a:
+
+/usr/lib/x86_64-linux-gnu/libz.so:
+
+/usr/lib/x86_64-linux-gnu/libpng.so:
+
+/usr/lib/x86_64-linux-gnu/libz.so:
+
+/usr/lib/x86_64-linux-gnu/libpng.so:
+
+_deps/matplotplusplus-build/source/3rd_party/libnodesoup.a:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
 

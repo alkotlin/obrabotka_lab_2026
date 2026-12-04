@@ -349,7 +349,51 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/MNK_base.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/Matrix.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/PhysValue.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/Plotter.hpp
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/au_all_units.hh
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build/source/matplot/matplot/detail/exports.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/bars.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/box_chart.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/circles.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/contours.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/error_bar.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/filled_area.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/function_line.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/histogram.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/labels.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/line.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/matrix.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/network.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/parallel_lines.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/stair.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/string_function.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/surface.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/axes_objects/vectors.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/backend/backend_interface.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/backend/backend_registry.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/backend/gnuplot.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/core/axes_object.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/core/axes_type.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/core/axis_type.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/core/figure_registry.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/core/figure_type.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/core/legend.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/core/line_spec.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/detail/config.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/freestanding/axes_functions.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/freestanding/axes_lim.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/freestanding/histcounts.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/freestanding/plot.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/matplot.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/colors.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/common.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/concepts.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/contourc.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/geodata.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/handle_types.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/keywords.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/popen.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/source/matplot/util/type_traits.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/Cholesky
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/Core
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/Dense
@@ -441,7 +485,6 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Core/VectorBlock.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Core/VectorwiseOp.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Core/Visitor.h
- /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Core/arch/Default/BFloat16.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Core/arch/Default/ConjHelper.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Core/arch/Default/GenericPacketMathFunctions.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Core/arch/Default/GenericPacketMathFunctionsFwd.h
@@ -517,7 +560,7 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Geometry/Transform.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Geometry/Translation.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Geometry/Umeyama.h
- /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Geometry/arch/Geometry_SIMD.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Geometry/arch/Geometry_SSE.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Householder/BlockHouseholder.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Householder/Householder.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/Householder/HouseholderSequence.h
@@ -526,7 +569,7 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/LU/FullPivLU.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/LU/InverseImpl.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/LU/PartialPivLU.h
- /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/LU/arch/InverseSize4.h
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/LU/arch/Inverse_SSE.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/QR/ColPivHouseholderQR.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/QR/CompleteOrthogonalDecomposition.h
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/Eigen/src/QR/FullPivHouseholderQR.h
@@ -690,6 +733,7 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /usr/include/c++/15/bits/exception.h
  /usr/include/c++/15/bits/exception_defines.h
  /usr/include/c++/15/bits/exception_ptr.h
+ /usr/include/c++/15/bits/fstream.tcc
  /usr/include/c++/15/bits/functexcept.h
  /usr/include/c++/15/bits/functional_hash.h
  /usr/include/c++/15/bits/hash_bytes.h
@@ -698,6 +742,7 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /usr/include/c++/15/bits/invoke.h
  /usr/include/c++/15/bits/ios_base.h
  /usr/include/c++/15/bits/istream.tcc
+ /usr/include/c++/15/bits/list.tcc
  /usr/include/c++/15/bits/locale_classes.h
  /usr/include/c++/15/bits/locale_classes.tcc
  /usr/include/c++/15/bits/locale_conv.h
@@ -739,11 +784,15 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /usr/include/c++/15/bits/stl_iterator.h
  /usr/include/c++/15/bits/stl_iterator_base_funcs.h
  /usr/include/c++/15/bits/stl_iterator_base_types.h
+ /usr/include/c++/15/bits/stl_list.h
+ /usr/include/c++/15/bits/stl_map.h
+ /usr/include/c++/15/bits/stl_multimap.h
  /usr/include/c++/15/bits/stl_numeric.h
  /usr/include/c++/15/bits/stl_pair.h
  /usr/include/c++/15/bits/stl_raw_storage_iter.h
  /usr/include/c++/15/bits/stl_relops.h
  /usr/include/c++/15/bits/stl_tempbuf.h
+ /usr/include/c++/15/bits/stl_tree.h
  /usr/include/c++/15/bits/stl_uninitialized.h
  /usr/include/c++/15/bits/stl_vector.h
  /usr/include/c++/15/bits/streambuf.tcc
@@ -786,6 +835,7 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /usr/include/c++/15/ext/numeric_traits.h
  /usr/include/c++/15/ext/string_conversions.h
  /usr/include/c++/15/ext/type_traits.h
+ /usr/include/c++/15/fstream
  /usr/include/c++/15/functional
  /usr/include/c++/15/initializer_list
  /usr/include/c++/15/iomanip
@@ -794,10 +844,13 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /usr/include/c++/15/iostream
  /usr/include/c++/15/istream
  /usr/include/c++/15/limits
+ /usr/include/c++/15/list
  /usr/include/c++/15/locale
+ /usr/include/c++/15/map
  /usr/include/c++/15/memory
  /usr/include/c++/15/new
  /usr/include/c++/15/numeric
+ /usr/include/c++/15/optional
  /usr/include/c++/15/ostream
  /usr/include/c++/15/pstl/execution_defs.h
  /usr/include/c++/15/pstl/glue_algorithm_defs.h
@@ -831,8 +884,10 @@ CMakeFiles/MyProject.dir/main.cpp.o
  /usr/include/c++/15/utility
  /usr/include/c++/15/vector
  /usr/include/x86_64-linux-gnu/c++/15/bits/atomic_word.h
+ /usr/include/x86_64-linux-gnu/c++/15/bits/basic_file.h
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h
+ /usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++locale.h
  /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h
  /usr/include/x86_64-linux-gnu/c++/15/bits/ctype_base.h
@@ -878,7 +933,11 @@ MyProject
  /usr/lib/x86_64-linux-gnu/libc_nonshared.a
  /usr/lib/x86_64-linux-gnu/libm.so.6
  /usr/lib/x86_64-linux-gnu/libmvec.so.1
+ /usr/lib/x86_64-linux-gnu/libpng.so
+ /usr/lib/x86_64-linux-gnu/libz.so
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/MyProject.dir/Excel.cpp.o
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/MyProject.dir/main.cpp.o
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build/source/3rd_party/libnodesoup.a
+ /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build/source/matplot/libmatplot.a
  /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/output/libOpenXLSXd.so.0.3.1
 

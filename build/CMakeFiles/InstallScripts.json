@@ -3,6 +3,10 @@
 	[
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/doc/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/doc/examples/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/doc/special_examples/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/doc/snippets/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/test/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/failtest/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/blas/cmake_install.cmake",
@@ -10,6 +14,9 @@
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/unsupported/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/unsupported/Eigen/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/unsupported/Eigen/CXX11/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/unsupported/doc/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/unsupported/doc/examples/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/unsupported/doc/snippets/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/unsupported/test/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/demos/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/scripts/cmake_install.cmake",
@@ -19,7 +26,11 @@
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/least-squares-cpp/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/least-squares-cpp/dep/cmake_install.cmake",
 		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/least-squares-cpp/include/cmake_install.cmake",
-		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/least-squares-cpp/cmake/cmake_install.cmake"
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/least-squares-cpp/cmake/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build/source/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build/source/3rd_party/cmake_install.cmake",
+		"/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build/source/matplot/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

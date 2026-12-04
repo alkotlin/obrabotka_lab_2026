@@ -666,20 +666,6 @@ mixingtypes_6/fast:
 .PHONY : mixingtypes_6/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/io.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/io.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/io.dir/rule
-
-# Convenience name for target.
-io: external/eigen/test/CMakeFiles/io.dir/rule
-.PHONY : io
-
-# fast build rule for target.
-io/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/io.dir/build.make external/eigen/test/CMakeFiles/io.dir/build
-.PHONY : io/fast
-
-# Convenience name for target.
 external/eigen/test/CMakeFiles/packetmath.dir/rule:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath.dir/rule
 .PHONY : external/eigen/test/CMakeFiles/packetmath.dir/rule
@@ -778,130 +764,74 @@ packetmath_6/fast:
 .PHONY : packetmath_6/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_7.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_7.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_7.dir/rule
+external/eigen/test/CMakeFiles/unalignedassert.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/unalignedassert.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/unalignedassert.dir/rule
 
 # Convenience name for target.
-packetmath_7: external/eigen/test/CMakeFiles/packetmath_7.dir/rule
-.PHONY : packetmath_7
+unalignedassert: external/eigen/test/CMakeFiles/unalignedassert.dir/rule
+.PHONY : unalignedassert
 
 # fast build rule for target.
-packetmath_7/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_7.dir/build.make external/eigen/test/CMakeFiles/packetmath_7.dir/build
-.PHONY : packetmath_7/fast
+unalignedassert/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert.dir/build.make external/eigen/test/CMakeFiles/unalignedassert.dir/build
+.PHONY : unalignedassert/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_8.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_8.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_8.dir/rule
+external/eigen/test/CMakeFiles/unalignedassert_1.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/unalignedassert_1.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/unalignedassert_1.dir/rule
 
 # Convenience name for target.
-packetmath_8: external/eigen/test/CMakeFiles/packetmath_8.dir/rule
-.PHONY : packetmath_8
+unalignedassert_1: external/eigen/test/CMakeFiles/unalignedassert_1.dir/rule
+.PHONY : unalignedassert_1
 
 # fast build rule for target.
-packetmath_8/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_8.dir/build.make external/eigen/test/CMakeFiles/packetmath_8.dir/build
-.PHONY : packetmath_8/fast
+unalignedassert_1/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_1.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_1.dir/build
+.PHONY : unalignedassert_1/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_9.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_9.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_9.dir/rule
+external/eigen/test/CMakeFiles/unalignedassert_2.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/unalignedassert_2.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/unalignedassert_2.dir/rule
 
 # Convenience name for target.
-packetmath_9: external/eigen/test/CMakeFiles/packetmath_9.dir/rule
-.PHONY : packetmath_9
+unalignedassert_2: external/eigen/test/CMakeFiles/unalignedassert_2.dir/rule
+.PHONY : unalignedassert_2
 
 # fast build rule for target.
-packetmath_9/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_9.dir/build.make external/eigen/test/CMakeFiles/packetmath_9.dir/build
-.PHONY : packetmath_9/fast
+unalignedassert_2/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_2.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_2.dir/build
+.PHONY : unalignedassert_2/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_10.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_10.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_10.dir/rule
+external/eigen/test/CMakeFiles/unalignedassert_3.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/unalignedassert_3.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/unalignedassert_3.dir/rule
 
 # Convenience name for target.
-packetmath_10: external/eigen/test/CMakeFiles/packetmath_10.dir/rule
-.PHONY : packetmath_10
+unalignedassert_3: external/eigen/test/CMakeFiles/unalignedassert_3.dir/rule
+.PHONY : unalignedassert_3
 
 # fast build rule for target.
-packetmath_10/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_10.dir/build.make external/eigen/test/CMakeFiles/packetmath_10.dir/build
-.PHONY : packetmath_10/fast
+unalignedassert_3/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_3.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_3.dir/build
+.PHONY : unalignedassert_3/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_11.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_11.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_11.dir/rule
+external/eigen/test/CMakeFiles/unalignedassert_4.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/unalignedassert_4.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/unalignedassert_4.dir/rule
 
 # Convenience name for target.
-packetmath_11: external/eigen/test/CMakeFiles/packetmath_11.dir/rule
-.PHONY : packetmath_11
+unalignedassert_4: external/eigen/test/CMakeFiles/unalignedassert_4.dir/rule
+.PHONY : unalignedassert_4
 
 # fast build rule for target.
-packetmath_11/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_11.dir/build.make external/eigen/test/CMakeFiles/packetmath_11.dir/build
-.PHONY : packetmath_11/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_12.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_12.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_12.dir/rule
-
-# Convenience name for target.
-packetmath_12: external/eigen/test/CMakeFiles/packetmath_12.dir/rule
-.PHONY : packetmath_12
-
-# fast build rule for target.
-packetmath_12/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_12.dir/build.make external/eigen/test/CMakeFiles/packetmath_12.dir/build
-.PHONY : packetmath_12/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_13.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_13.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_13.dir/rule
-
-# Convenience name for target.
-packetmath_13: external/eigen/test/CMakeFiles/packetmath_13.dir/rule
-.PHONY : packetmath_13
-
-# fast build rule for target.
-packetmath_13/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_13.dir/build.make external/eigen/test/CMakeFiles/packetmath_13.dir/build
-.PHONY : packetmath_13/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_14.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_14.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_14.dir/rule
-
-# Convenience name for target.
-packetmath_14: external/eigen/test/CMakeFiles/packetmath_14.dir/rule
-.PHONY : packetmath_14
-
-# fast build rule for target.
-packetmath_14/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_14.dir/build.make external/eigen/test/CMakeFiles/packetmath_14.dir/build
-.PHONY : packetmath_14/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/packetmath_15.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/packetmath_15.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/packetmath_15.dir/rule
-
-# Convenience name for target.
-packetmath_15: external/eigen/test/CMakeFiles/packetmath_15.dir/rule
-.PHONY : packetmath_15
-
-# fast build rule for target.
-packetmath_15/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_15.dir/build.make external/eigen/test/CMakeFiles/packetmath_15.dir/build
-.PHONY : packetmath_15/fast
+unalignedassert_4/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_4.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_4.dir/build
+.PHONY : unalignedassert_4/fast
 
 # Convenience name for target.
 external/eigen/test/CMakeFiles/vectorization_logic.dir/rule:
@@ -1056,20 +986,6 @@ basicstuff_7: external/eigen/test/CMakeFiles/basicstuff_7.dir/rule
 basicstuff_7/fast:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_7.dir/build.make external/eigen/test/CMakeFiles/basicstuff_7.dir/build
 .PHONY : basicstuff_7/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/basicstuff_8.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/basicstuff_8.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/basicstuff_8.dir/rule
-
-# Convenience name for target.
-basicstuff_8: external/eigen/test/CMakeFiles/basicstuff_8.dir/rule
-.PHONY : basicstuff_8
-
-# fast build rule for target.
-basicstuff_8/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_8.dir/build.make external/eigen/test/CMakeFiles/basicstuff_8.dir/build
-.PHONY : basicstuff_8/fast
 
 # Convenience name for target.
 external/eigen/test/CMakeFiles/constructor.dir/rule:
@@ -2514,20 +2430,6 @@ product_small_7/fast:
 .PHONY : product_small_7/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/product_small_9.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/product_small_9.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/product_small_9.dir/rule
-
-# Convenience name for target.
-product_small_9: external/eigen/test/CMakeFiles/product_small_9.dir/rule
-.PHONY : product_small_9
-
-# fast build rule for target.
-product_small_9/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_9.dir/build.make external/eigen/test/CMakeFiles/product_small_9.dir/build
-.PHONY : product_small_9/fast
-
-# Convenience name for target.
 external/eigen/test/CMakeFiles/product_large.dir/rule:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/product_large.dir/rule
 .PHONY : external/eigen/test/CMakeFiles/product_large.dir/rule
@@ -2624,62 +2526,6 @@ product_large_6: external/eigen/test/CMakeFiles/product_large_6.dir/rule
 product_large_6/fast:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_6.dir/build.make external/eigen/test/CMakeFiles/product_large_6.dir/build
 .PHONY : product_large_6/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/product_large_7.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/product_large_7.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/product_large_7.dir/rule
-
-# Convenience name for target.
-product_large_7: external/eigen/test/CMakeFiles/product_large_7.dir/rule
-.PHONY : product_large_7
-
-# fast build rule for target.
-product_large_7/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_7.dir/build.make external/eigen/test/CMakeFiles/product_large_7.dir/build
-.PHONY : product_large_7/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/product_large_8.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/product_large_8.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/product_large_8.dir/rule
-
-# Convenience name for target.
-product_large_8: external/eigen/test/CMakeFiles/product_large_8.dir/rule
-.PHONY : product_large_8
-
-# fast build rule for target.
-product_large_8/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_8.dir/build.make external/eigen/test/CMakeFiles/product_large_8.dir/build
-.PHONY : product_large_8/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/product_large_9.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/product_large_9.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/product_large_9.dir/rule
-
-# Convenience name for target.
-product_large_9: external/eigen/test/CMakeFiles/product_large_9.dir/rule
-.PHONY : product_large_9
-
-# fast build rule for target.
-product_large_9/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_9.dir/build.make external/eigen/test/CMakeFiles/product_large_9.dir/build
-.PHONY : product_large_9/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/product_large_10.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/product_large_10.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/product_large_10.dir/rule
-
-# Convenience name for target.
-product_large_10: external/eigen/test/CMakeFiles/product_large_10.dir/rule
-.PHONY : product_large_10
-
-# fast build rule for target.
-product_large_10/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_10.dir/build.make external/eigen/test/CMakeFiles/product_large_10.dir/build
-.PHONY : product_large_10/fast
 
 # Convenience name for target.
 external/eigen/test/CMakeFiles/product_extra.dir/rule:
@@ -3298,34 +3144,6 @@ commainitializer/fast:
 .PHONY : commainitializer/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/commainitializer_1.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/commainitializer_1.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/commainitializer_1.dir/rule
-
-# Convenience name for target.
-commainitializer_1: external/eigen/test/CMakeFiles/commainitializer_1.dir/rule
-.PHONY : commainitializer_1
-
-# fast build rule for target.
-commainitializer_1/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_1.dir/build.make external/eigen/test/CMakeFiles/commainitializer_1.dir/build
-.PHONY : commainitializer_1/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/commainitializer_2.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/commainitializer_2.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/commainitializer_2.dir/rule
-
-# Convenience name for target.
-commainitializer_2: external/eigen/test/CMakeFiles/commainitializer_2.dir/rule
-.PHONY : commainitializer_2
-
-# fast build rule for target.
-commainitializer_2/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_2.dir/build.make external/eigen/test/CMakeFiles/commainitializer_2.dir/build
-.PHONY : commainitializer_2/fast
-
-# Convenience name for target.
 external/eigen/test/CMakeFiles/smallvectors.dir/rule:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/smallvectors.dir/rule
 .PHONY : external/eigen/test/CMakeFiles/smallvectors.dir/rule
@@ -3830,34 +3648,6 @@ array_cwise_6/fast:
 .PHONY : array_cwise_6/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/array_cwise_7.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/array_cwise_7.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/array_cwise_7.dir/rule
-
-# Convenience name for target.
-array_cwise_7: external/eigen/test/CMakeFiles/array_cwise_7.dir/rule
-.PHONY : array_cwise_7
-
-# fast build rule for target.
-array_cwise_7/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_7.dir/build.make external/eigen/test/CMakeFiles/array_cwise_7.dir/build
-.PHONY : array_cwise_7/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/array_cwise_8.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/array_cwise_8.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/array_cwise_8.dir/rule
-
-# Convenience name for target.
-array_cwise_8: external/eigen/test/CMakeFiles/array_cwise_8.dir/rule
-.PHONY : array_cwise_8
-
-# fast build rule for target.
-array_cwise_8/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_8.dir/build.make external/eigen/test/CMakeFiles/array_cwise_8.dir/build
-.PHONY : array_cwise_8/fast
-
-# Convenience name for target.
 external/eigen/test/CMakeFiles/array_for_matrix.dir/rule:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/array_for_matrix.dir/rule
 .PHONY : external/eigen/test/CMakeFiles/array_for_matrix.dir/rule
@@ -4318,20 +4108,6 @@ ref_6: external/eigen/test/CMakeFiles/ref_6.dir/rule
 ref_6/fast:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_6.dir/build.make external/eigen/test/CMakeFiles/ref_6.dir/build
 .PHONY : ref_6/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/ref_8.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/ref_8.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/ref_8.dir/rule
-
-# Convenience name for target.
-ref_8: external/eigen/test/CMakeFiles/ref_8.dir/rule
-.PHONY : ref_8
-
-# fast build rule for target.
-ref_8/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_8.dir/build.make external/eigen/test/CMakeFiles/ref_8.dir/build
-.PHONY : ref_8/fast
 
 # Convenience name for target.
 external/eigen/test/CMakeFiles/ref_7.dir/rule:
@@ -10074,88 +9850,46 @@ simplicial_cholesky/fast:
 .PHONY : simplicial_cholesky/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/rule
+external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/rule
 
 # Convenience name for target.
-simplicial_cholesky_11: external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/rule
-.PHONY : simplicial_cholesky_11
+simplicial_cholesky_1: external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/rule
+.PHONY : simplicial_cholesky_1
 
 # fast build rule for target.
-simplicial_cholesky_11/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/build
-.PHONY : simplicial_cholesky_11/fast
+simplicial_cholesky_1/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/build
+.PHONY : simplicial_cholesky_1/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/rule
+external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/rule
 
 # Convenience name for target.
-simplicial_cholesky_12: external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/rule
-.PHONY : simplicial_cholesky_12
+simplicial_cholesky_2: external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/rule
+.PHONY : simplicial_cholesky_2
 
 # fast build rule for target.
-simplicial_cholesky_12/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/build
-.PHONY : simplicial_cholesky_12/fast
+simplicial_cholesky_2/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/build
+.PHONY : simplicial_cholesky_2/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/rule
+external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/rule:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/rule
+.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/rule
 
 # Convenience name for target.
-simplicial_cholesky_13: external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/rule
-.PHONY : simplicial_cholesky_13
+simplicial_cholesky_3: external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/rule
+.PHONY : simplicial_cholesky_3
 
 # fast build rule for target.
-simplicial_cholesky_13/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/build
-.PHONY : simplicial_cholesky_13/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/rule
-
-# Convenience name for target.
-simplicial_cholesky_21: external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/rule
-.PHONY : simplicial_cholesky_21
-
-# fast build rule for target.
-simplicial_cholesky_21/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/build
-.PHONY : simplicial_cholesky_21/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/rule
-
-# Convenience name for target.
-simplicial_cholesky_22: external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/rule
-.PHONY : simplicial_cholesky_22
-
-# fast build rule for target.
-simplicial_cholesky_22/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/build
-.PHONY : simplicial_cholesky_22/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/rule
-
-# Convenience name for target.
-simplicial_cholesky_23: external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/rule
-.PHONY : simplicial_cholesky_23
-
-# fast build rule for target.
-simplicial_cholesky_23/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/build
-.PHONY : simplicial_cholesky_23/fast
+simplicial_cholesky_3/fast:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/build
+.PHONY : simplicial_cholesky_3/fast
 
 # Convenience name for target.
 external/eigen/test/CMakeFiles/conjugate_gradient.dir/rule:
@@ -11124,20 +10858,6 @@ rvalue_types_4/fast:
 .PHONY : rvalue_types_4/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/rvalue_types_5.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/rvalue_types_5.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/rvalue_types_5.dir/rule
-
-# Convenience name for target.
-rvalue_types_5: external/eigen/test/CMakeFiles/rvalue_types_5.dir/rule
-.PHONY : rvalue_types_5
-
-# fast build rule for target.
-rvalue_types_5/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_5.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_5.dir/build
-.PHONY : rvalue_types_5/fast
-
-# Convenience name for target.
 external/eigen/test/CMakeFiles/dense_storage.dir/rule:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/dense_storage.dir/rule
 .PHONY : external/eigen/test/CMakeFiles/dense_storage.dir/rule
@@ -11320,20 +11040,6 @@ half_float/fast:
 .PHONY : half_float/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/bfloat16_float.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/bfloat16_float.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/bfloat16_float.dir/rule
-
-# Convenience name for target.
-bfloat16_float: external/eigen/test/CMakeFiles/bfloat16_float.dir/rule
-.PHONY : bfloat16_float
-
-# fast build rule for target.
-bfloat16_float/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/bfloat16_float.dir/build.make external/eigen/test/CMakeFiles/bfloat16_float.dir/build
-.PHONY : bfloat16_float/fast
-
-# Convenience name for target.
 external/eigen/test/CMakeFiles/array_of_string.dir/rule:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/array_of_string.dir/rule
 .PHONY : external/eigen/test/CMakeFiles/array_of_string.dir/rule
@@ -11390,132 +11096,6 @@ stl_iterators_1/fast:
 .PHONY : stl_iterators_1/fast
 
 # Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil.dir/rule
-
-# Convenience name for target.
-blasutil: external/eigen/test/CMakeFiles/blasutil.dir/rule
-.PHONY : blasutil
-
-# fast build rule for target.
-blasutil/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil.dir/build.make external/eigen/test/CMakeFiles/blasutil.dir/build
-.PHONY : blasutil/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_1.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_1.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_1.dir/rule
-
-# Convenience name for target.
-blasutil_1: external/eigen/test/CMakeFiles/blasutil_1.dir/rule
-.PHONY : blasutil_1
-
-# fast build rule for target.
-blasutil_1/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_1.dir/build.make external/eigen/test/CMakeFiles/blasutil_1.dir/build
-.PHONY : blasutil_1/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_2.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_2.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_2.dir/rule
-
-# Convenience name for target.
-blasutil_2: external/eigen/test/CMakeFiles/blasutil_2.dir/rule
-.PHONY : blasutil_2
-
-# fast build rule for target.
-blasutil_2/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_2.dir/build.make external/eigen/test/CMakeFiles/blasutil_2.dir/build
-.PHONY : blasutil_2/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_3.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_3.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_3.dir/rule
-
-# Convenience name for target.
-blasutil_3: external/eigen/test/CMakeFiles/blasutil_3.dir/rule
-.PHONY : blasutil_3
-
-# fast build rule for target.
-blasutil_3/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_3.dir/build.make external/eigen/test/CMakeFiles/blasutil_3.dir/build
-.PHONY : blasutil_3/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_4.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_4.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_4.dir/rule
-
-# Convenience name for target.
-blasutil_4: external/eigen/test/CMakeFiles/blasutil_4.dir/rule
-.PHONY : blasutil_4
-
-# fast build rule for target.
-blasutil_4/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_4.dir/build.make external/eigen/test/CMakeFiles/blasutil_4.dir/build
-.PHONY : blasutil_4/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_5.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_5.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_5.dir/rule
-
-# Convenience name for target.
-blasutil_5: external/eigen/test/CMakeFiles/blasutil_5.dir/rule
-.PHONY : blasutil_5
-
-# fast build rule for target.
-blasutil_5/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_5.dir/build.make external/eigen/test/CMakeFiles/blasutil_5.dir/build
-.PHONY : blasutil_5/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_6.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_6.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_6.dir/rule
-
-# Convenience name for target.
-blasutil_6: external/eigen/test/CMakeFiles/blasutil_6.dir/rule
-.PHONY : blasutil_6
-
-# fast build rule for target.
-blasutil_6/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_6.dir/build.make external/eigen/test/CMakeFiles/blasutil_6.dir/build
-.PHONY : blasutil_6/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_7.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_7.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_7.dir/rule
-
-# Convenience name for target.
-blasutil_7: external/eigen/test/CMakeFiles/blasutil_7.dir/rule
-.PHONY : blasutil_7
-
-# fast build rule for target.
-blasutil_7/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_7.dir/build.make external/eigen/test/CMakeFiles/blasutil_7.dir/build
-.PHONY : blasutil_7/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/blasutil_8.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/blasutil_8.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/blasutil_8.dir/rule
-
-# Convenience name for target.
-blasutil_8: external/eigen/test/CMakeFiles/blasutil_8.dir/rule
-.PHONY : blasutil_8
-
-# fast build rule for target.
-blasutil_8/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_8.dir/build.make external/eigen/test/CMakeFiles/blasutil_8.dir/build
-.PHONY : blasutil_8/fast
-
-# Convenience name for target.
 external/eigen/test/CMakeFiles/bug1213.dir/rule:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/bug1213.dir/rule
 .PHONY : external/eigen/test/CMakeFiles/bug1213.dir/rule
@@ -11542,20 +11122,6 @@ fastmath: external/eigen/test/CMakeFiles/fastmath.dir/rule
 fastmath/fast:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/fastmath.dir/build.make external/eigen/test/CMakeFiles/fastmath.dir/build
 .PHONY : fastmath/fast
-
-# Convenience name for target.
-external/eigen/test/CMakeFiles/buildsmoketests.dir/rule:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 external/eigen/test/CMakeFiles/buildsmoketests.dir/rule
-.PHONY : external/eigen/test/CMakeFiles/buildsmoketests.dir/rule
-
-# Convenience name for target.
-buildsmoketests: external/eigen/test/CMakeFiles/buildsmoketests.dir/rule
-.PHONY : buildsmoketests
-
-# fast build rule for target.
-buildsmoketests/fast:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/buildsmoketests.dir/build.make external/eigen/test/CMakeFiles/buildsmoketests.dir/build
-.PHONY : buildsmoketests/fast
 
 adjoint.o: adjoint.cpp.o
 .PHONY : adjoint.o
@@ -11628,8 +11194,6 @@ array_cwise.cpp.o:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_4.dir/build.make external/eigen/test/CMakeFiles/array_cwise_4.dir/array_cwise.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_5.dir/build.make external/eigen/test/CMakeFiles/array_cwise_5.dir/array_cwise.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_6.dir/build.make external/eigen/test/CMakeFiles/array_cwise_6.dir/array_cwise.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_7.dir/build.make external/eigen/test/CMakeFiles/array_cwise_7.dir/array_cwise.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_8.dir/build.make external/eigen/test/CMakeFiles/array_cwise_8.dir/array_cwise.cpp.o
 .PHONY : array_cwise.cpp.o
 
 array_cwise.i: array_cwise.cpp.i
@@ -11643,8 +11207,6 @@ array_cwise.cpp.i:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_4.dir/build.make external/eigen/test/CMakeFiles/array_cwise_4.dir/array_cwise.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_5.dir/build.make external/eigen/test/CMakeFiles/array_cwise_5.dir/array_cwise.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_6.dir/build.make external/eigen/test/CMakeFiles/array_cwise_6.dir/array_cwise.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_7.dir/build.make external/eigen/test/CMakeFiles/array_cwise_7.dir/array_cwise.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_8.dir/build.make external/eigen/test/CMakeFiles/array_cwise_8.dir/array_cwise.cpp.i
 .PHONY : array_cwise.cpp.i
 
 array_cwise.s: array_cwise.cpp.s
@@ -11658,8 +11220,6 @@ array_cwise.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_4.dir/build.make external/eigen/test/CMakeFiles/array_cwise_4.dir/array_cwise.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_5.dir/build.make external/eigen/test/CMakeFiles/array_cwise_5.dir/array_cwise.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_6.dir/build.make external/eigen/test/CMakeFiles/array_cwise_6.dir/array_cwise.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_7.dir/build.make external/eigen/test/CMakeFiles/array_cwise_7.dir/array_cwise.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/array_cwise_8.dir/build.make external/eigen/test/CMakeFiles/array_cwise_8.dir/array_cwise.cpp.s
 .PHONY : array_cwise.cpp.s
 
 array_for_matrix.o: array_for_matrix.cpp.o
@@ -11854,7 +11414,6 @@ basicstuff.cpp.o:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_5.dir/build.make external/eigen/test/CMakeFiles/basicstuff_5.dir/basicstuff.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_6.dir/build.make external/eigen/test/CMakeFiles/basicstuff_6.dir/basicstuff.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_7.dir/build.make external/eigen/test/CMakeFiles/basicstuff_7.dir/basicstuff.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_8.dir/build.make external/eigen/test/CMakeFiles/basicstuff_8.dir/basicstuff.cpp.o
 .PHONY : basicstuff.cpp.o
 
 basicstuff.i: basicstuff.cpp.i
@@ -11869,7 +11428,6 @@ basicstuff.cpp.i:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_5.dir/build.make external/eigen/test/CMakeFiles/basicstuff_5.dir/basicstuff.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_6.dir/build.make external/eigen/test/CMakeFiles/basicstuff_6.dir/basicstuff.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_7.dir/build.make external/eigen/test/CMakeFiles/basicstuff_7.dir/basicstuff.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_8.dir/build.make external/eigen/test/CMakeFiles/basicstuff_8.dir/basicstuff.cpp.i
 .PHONY : basicstuff.cpp.i
 
 basicstuff.s: basicstuff.cpp.s
@@ -11884,7 +11442,6 @@ basicstuff.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_5.dir/build.make external/eigen/test/CMakeFiles/basicstuff_5.dir/basicstuff.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_6.dir/build.make external/eigen/test/CMakeFiles/basicstuff_6.dir/basicstuff.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_7.dir/build.make external/eigen/test/CMakeFiles/basicstuff_7.dir/basicstuff.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/basicstuff_8.dir/build.make external/eigen/test/CMakeFiles/basicstuff_8.dir/basicstuff.cpp.s
 .PHONY : basicstuff.cpp.s
 
 bdcsvd.o: bdcsvd.cpp.o
@@ -11944,30 +11501,6 @@ bdcsvd.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/bdcsvd_2.dir/build.make external/eigen/test/CMakeFiles/bdcsvd_2.dir/bdcsvd.cpp.s
 .PHONY : bdcsvd.cpp.s
 
-bfloat16_float.o: bfloat16_float.cpp.o
-.PHONY : bfloat16_float.o
-
-# target to build an object file
-bfloat16_float.cpp.o:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/bfloat16_float.dir/build.make external/eigen/test/CMakeFiles/bfloat16_float.dir/bfloat16_float.cpp.o
-.PHONY : bfloat16_float.cpp.o
-
-bfloat16_float.i: bfloat16_float.cpp.i
-.PHONY : bfloat16_float.i
-
-# target to preprocess a source file
-bfloat16_float.cpp.i:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/bfloat16_float.dir/build.make external/eigen/test/CMakeFiles/bfloat16_float.dir/bfloat16_float.cpp.i
-.PHONY : bfloat16_float.cpp.i
-
-bfloat16_float.s: bfloat16_float.cpp.s
-.PHONY : bfloat16_float.s
-
-# target to generate assembly for a file
-bfloat16_float.cpp.s:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/bfloat16_float.dir/build.make external/eigen/test/CMakeFiles/bfloat16_float.dir/bfloat16_float.cpp.s
-.PHONY : bfloat16_float.cpp.s
-
 bicgstab.o: bicgstab.cpp.o
 .PHONY : bicgstab.o
 
@@ -11997,51 +11530,6 @@ bicgstab.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/bicgstab_2.dir/build.make external/eigen/test/CMakeFiles/bicgstab_2.dir/bicgstab.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/bicgstab_3.dir/build.make external/eigen/test/CMakeFiles/bicgstab_3.dir/bicgstab.cpp.s
 .PHONY : bicgstab.cpp.s
-
-blasutil.o: blasutil.cpp.o
-.PHONY : blasutil.o
-
-# target to build an object file
-blasutil.cpp.o:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_1.dir/build.make external/eigen/test/CMakeFiles/blasutil_1.dir/blasutil.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_2.dir/build.make external/eigen/test/CMakeFiles/blasutil_2.dir/blasutil.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_3.dir/build.make external/eigen/test/CMakeFiles/blasutil_3.dir/blasutil.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_4.dir/build.make external/eigen/test/CMakeFiles/blasutil_4.dir/blasutil.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_5.dir/build.make external/eigen/test/CMakeFiles/blasutil_5.dir/blasutil.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_6.dir/build.make external/eigen/test/CMakeFiles/blasutil_6.dir/blasutil.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_7.dir/build.make external/eigen/test/CMakeFiles/blasutil_7.dir/blasutil.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_8.dir/build.make external/eigen/test/CMakeFiles/blasutil_8.dir/blasutil.cpp.o
-.PHONY : blasutil.cpp.o
-
-blasutil.i: blasutil.cpp.i
-.PHONY : blasutil.i
-
-# target to preprocess a source file
-blasutil.cpp.i:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_1.dir/build.make external/eigen/test/CMakeFiles/blasutil_1.dir/blasutil.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_2.dir/build.make external/eigen/test/CMakeFiles/blasutil_2.dir/blasutil.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_3.dir/build.make external/eigen/test/CMakeFiles/blasutil_3.dir/blasutil.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_4.dir/build.make external/eigen/test/CMakeFiles/blasutil_4.dir/blasutil.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_5.dir/build.make external/eigen/test/CMakeFiles/blasutil_5.dir/blasutil.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_6.dir/build.make external/eigen/test/CMakeFiles/blasutil_6.dir/blasutil.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_7.dir/build.make external/eigen/test/CMakeFiles/blasutil_7.dir/blasutil.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_8.dir/build.make external/eigen/test/CMakeFiles/blasutil_8.dir/blasutil.cpp.i
-.PHONY : blasutil.cpp.i
-
-blasutil.s: blasutil.cpp.s
-.PHONY : blasutil.s
-
-# target to generate assembly for a file
-blasutil.cpp.s:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_1.dir/build.make external/eigen/test/CMakeFiles/blasutil_1.dir/blasutil.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_2.dir/build.make external/eigen/test/CMakeFiles/blasutil_2.dir/blasutil.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_3.dir/build.make external/eigen/test/CMakeFiles/blasutil_3.dir/blasutil.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_4.dir/build.make external/eigen/test/CMakeFiles/blasutil_4.dir/blasutil.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_5.dir/build.make external/eigen/test/CMakeFiles/blasutil_5.dir/blasutil.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_6.dir/build.make external/eigen/test/CMakeFiles/blasutil_6.dir/blasutil.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_7.dir/build.make external/eigen/test/CMakeFiles/blasutil_7.dir/blasutil.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/blasutil_8.dir/build.make external/eigen/test/CMakeFiles/blasutil_8.dir/blasutil.cpp.s
-.PHONY : blasutil.cpp.s
 
 block.o: block.cpp.o
 .PHONY : block.o
@@ -12189,8 +11677,7 @@ commainitializer.o: commainitializer.cpp.o
 
 # target to build an object file
 commainitializer.cpp.o:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_1.dir/build.make external/eigen/test/CMakeFiles/commainitializer_1.dir/commainitializer.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_2.dir/build.make external/eigen/test/CMakeFiles/commainitializer_2.dir/commainitializer.cpp.o
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer.dir/build.make external/eigen/test/CMakeFiles/commainitializer.dir/commainitializer.cpp.o
 .PHONY : commainitializer.cpp.o
 
 commainitializer.i: commainitializer.cpp.i
@@ -12198,8 +11685,7 @@ commainitializer.i: commainitializer.cpp.i
 
 # target to preprocess a source file
 commainitializer.cpp.i:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_1.dir/build.make external/eigen/test/CMakeFiles/commainitializer_1.dir/commainitializer.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_2.dir/build.make external/eigen/test/CMakeFiles/commainitializer_2.dir/commainitializer.cpp.i
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer.dir/build.make external/eigen/test/CMakeFiles/commainitializer.dir/commainitializer.cpp.i
 .PHONY : commainitializer.cpp.i
 
 commainitializer.s: commainitializer.cpp.s
@@ -12207,8 +11693,7 @@ commainitializer.s: commainitializer.cpp.s
 
 # target to generate assembly for a file
 commainitializer.cpp.s:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_1.dir/build.make external/eigen/test/CMakeFiles/commainitializer_1.dir/commainitializer.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer_2.dir/build.make external/eigen/test/CMakeFiles/commainitializer_2.dir/commainitializer.cpp.s
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/commainitializer.dir/build.make external/eigen/test/CMakeFiles/commainitializer.dir/commainitializer.cpp.s
 .PHONY : commainitializer.cpp.s
 
 conjugate_gradient.o: conjugate_gradient.cpp.o
@@ -13441,30 +12926,6 @@ inverse.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/inverse_8.dir/build.make external/eigen/test/CMakeFiles/inverse_8.dir/inverse.cpp.s
 .PHONY : inverse.cpp.s
 
-io.o: io.cpp.o
-.PHONY : io.o
-
-# target to build an object file
-io.cpp.o:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/io.dir/build.make external/eigen/test/CMakeFiles/io.dir/io.cpp.o
-.PHONY : io.cpp.o
-
-io.i: io.cpp.i
-.PHONY : io.i
-
-# target to preprocess a source file
-io.cpp.i:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/io.dir/build.make external/eigen/test/CMakeFiles/io.dir/io.cpp.i
-.PHONY : io.cpp.i
-
-io.s: io.cpp.s
-.PHONY : io.s
-
-# target to generate assembly for a file
-io.cpp.s:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/io.dir/build.make external/eigen/test/CMakeFiles/io.dir/io.cpp.s
-.PHONY : io.cpp.s
-
 is_same_dense.o: is_same_dense.cpp.o
 .PHONY : is_same_dense.o
 
@@ -14190,15 +13651,6 @@ packetmath.cpp.o:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_4.dir/build.make external/eigen/test/CMakeFiles/packetmath_4.dir/packetmath.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_5.dir/build.make external/eigen/test/CMakeFiles/packetmath_5.dir/packetmath.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_6.dir/build.make external/eigen/test/CMakeFiles/packetmath_6.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_7.dir/build.make external/eigen/test/CMakeFiles/packetmath_7.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_8.dir/build.make external/eigen/test/CMakeFiles/packetmath_8.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_9.dir/build.make external/eigen/test/CMakeFiles/packetmath_9.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_10.dir/build.make external/eigen/test/CMakeFiles/packetmath_10.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_11.dir/build.make external/eigen/test/CMakeFiles/packetmath_11.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_12.dir/build.make external/eigen/test/CMakeFiles/packetmath_12.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_13.dir/build.make external/eigen/test/CMakeFiles/packetmath_13.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_14.dir/build.make external/eigen/test/CMakeFiles/packetmath_14.dir/packetmath.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_15.dir/build.make external/eigen/test/CMakeFiles/packetmath_15.dir/packetmath.cpp.o
 .PHONY : packetmath.cpp.o
 
 packetmath.i: packetmath.cpp.i
@@ -14212,15 +13664,6 @@ packetmath.cpp.i:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_4.dir/build.make external/eigen/test/CMakeFiles/packetmath_4.dir/packetmath.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_5.dir/build.make external/eigen/test/CMakeFiles/packetmath_5.dir/packetmath.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_6.dir/build.make external/eigen/test/CMakeFiles/packetmath_6.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_7.dir/build.make external/eigen/test/CMakeFiles/packetmath_7.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_8.dir/build.make external/eigen/test/CMakeFiles/packetmath_8.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_9.dir/build.make external/eigen/test/CMakeFiles/packetmath_9.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_10.dir/build.make external/eigen/test/CMakeFiles/packetmath_10.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_11.dir/build.make external/eigen/test/CMakeFiles/packetmath_11.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_12.dir/build.make external/eigen/test/CMakeFiles/packetmath_12.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_13.dir/build.make external/eigen/test/CMakeFiles/packetmath_13.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_14.dir/build.make external/eigen/test/CMakeFiles/packetmath_14.dir/packetmath.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_15.dir/build.make external/eigen/test/CMakeFiles/packetmath_15.dir/packetmath.cpp.i
 .PHONY : packetmath.cpp.i
 
 packetmath.s: packetmath.cpp.s
@@ -14234,15 +13677,6 @@ packetmath.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_4.dir/build.make external/eigen/test/CMakeFiles/packetmath_4.dir/packetmath.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_5.dir/build.make external/eigen/test/CMakeFiles/packetmath_5.dir/packetmath.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_6.dir/build.make external/eigen/test/CMakeFiles/packetmath_6.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_7.dir/build.make external/eigen/test/CMakeFiles/packetmath_7.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_8.dir/build.make external/eigen/test/CMakeFiles/packetmath_8.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_9.dir/build.make external/eigen/test/CMakeFiles/packetmath_9.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_10.dir/build.make external/eigen/test/CMakeFiles/packetmath_10.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_11.dir/build.make external/eigen/test/CMakeFiles/packetmath_11.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_12.dir/build.make external/eigen/test/CMakeFiles/packetmath_12.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_13.dir/build.make external/eigen/test/CMakeFiles/packetmath_13.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_14.dir/build.make external/eigen/test/CMakeFiles/packetmath_14.dir/packetmath.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/packetmath_15.dir/build.make external/eigen/test/CMakeFiles/packetmath_15.dir/packetmath.cpp.s
 .PHONY : packetmath.cpp.s
 
 permutationmatrices.o: permutationmatrices.cpp.o
@@ -14373,10 +13807,6 @@ product_large.cpp.o:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_4.dir/build.make external/eigen/test/CMakeFiles/product_large_4.dir/product_large.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_5.dir/build.make external/eigen/test/CMakeFiles/product_large_5.dir/product_large.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_6.dir/build.make external/eigen/test/CMakeFiles/product_large_6.dir/product_large.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_7.dir/build.make external/eigen/test/CMakeFiles/product_large_7.dir/product_large.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_8.dir/build.make external/eigen/test/CMakeFiles/product_large_8.dir/product_large.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_9.dir/build.make external/eigen/test/CMakeFiles/product_large_9.dir/product_large.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_10.dir/build.make external/eigen/test/CMakeFiles/product_large_10.dir/product_large.cpp.o
 .PHONY : product_large.cpp.o
 
 product_large.i: product_large.cpp.i
@@ -14390,10 +13820,6 @@ product_large.cpp.i:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_4.dir/build.make external/eigen/test/CMakeFiles/product_large_4.dir/product_large.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_5.dir/build.make external/eigen/test/CMakeFiles/product_large_5.dir/product_large.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_6.dir/build.make external/eigen/test/CMakeFiles/product_large_6.dir/product_large.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_7.dir/build.make external/eigen/test/CMakeFiles/product_large_7.dir/product_large.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_8.dir/build.make external/eigen/test/CMakeFiles/product_large_8.dir/product_large.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_9.dir/build.make external/eigen/test/CMakeFiles/product_large_9.dir/product_large.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_10.dir/build.make external/eigen/test/CMakeFiles/product_large_10.dir/product_large.cpp.i
 .PHONY : product_large.cpp.i
 
 product_large.s: product_large.cpp.s
@@ -14407,10 +13833,6 @@ product_large.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_4.dir/build.make external/eigen/test/CMakeFiles/product_large_4.dir/product_large.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_5.dir/build.make external/eigen/test/CMakeFiles/product_large_5.dir/product_large.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_6.dir/build.make external/eigen/test/CMakeFiles/product_large_6.dir/product_large.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_7.dir/build.make external/eigen/test/CMakeFiles/product_large_7.dir/product_large.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_8.dir/build.make external/eigen/test/CMakeFiles/product_large_8.dir/product_large.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_9.dir/build.make external/eigen/test/CMakeFiles/product_large_9.dir/product_large.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_large_10.dir/build.make external/eigen/test/CMakeFiles/product_large_10.dir/product_large.cpp.s
 .PHONY : product_large.cpp.s
 
 product_mmtr.o: product_mmtr.cpp.o
@@ -14546,7 +13968,6 @@ product_small.cpp.o:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_42.dir/build.make external/eigen/test/CMakeFiles/product_small_42.dir/product_small.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_43.dir/build.make external/eigen/test/CMakeFiles/product_small_43.dir/product_small.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_7.dir/build.make external/eigen/test/CMakeFiles/product_small_7.dir/product_small.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_9.dir/build.make external/eigen/test/CMakeFiles/product_small_9.dir/product_small.cpp.o
 .PHONY : product_small.cpp.o
 
 product_small.i: product_small.cpp.i
@@ -14574,7 +13995,6 @@ product_small.cpp.i:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_42.dir/build.make external/eigen/test/CMakeFiles/product_small_42.dir/product_small.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_43.dir/build.make external/eigen/test/CMakeFiles/product_small_43.dir/product_small.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_7.dir/build.make external/eigen/test/CMakeFiles/product_small_7.dir/product_small.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_9.dir/build.make external/eigen/test/CMakeFiles/product_small_9.dir/product_small.cpp.i
 .PHONY : product_small.cpp.i
 
 product_small.s: product_small.cpp.s
@@ -14602,7 +14022,6 @@ product_small.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_42.dir/build.make external/eigen/test/CMakeFiles/product_small_42.dir/product_small.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_43.dir/build.make external/eigen/test/CMakeFiles/product_small_43.dir/product_small.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_7.dir/build.make external/eigen/test/CMakeFiles/product_small_7.dir/product_small.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/product_small_9.dir/build.make external/eigen/test/CMakeFiles/product_small_9.dir/product_small.cpp.s
 .PHONY : product_small.cpp.s
 
 product_symm.o: product_symm.cpp.o
@@ -15144,7 +14563,6 @@ ref.cpp.o:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_4.dir/build.make external/eigen/test/CMakeFiles/ref_4.dir/ref.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_5.dir/build.make external/eigen/test/CMakeFiles/ref_5.dir/ref.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_6.dir/build.make external/eigen/test/CMakeFiles/ref_6.dir/ref.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_8.dir/build.make external/eigen/test/CMakeFiles/ref_8.dir/ref.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_7.dir/build.make external/eigen/test/CMakeFiles/ref_7.dir/ref.cpp.o
 .PHONY : ref.cpp.o
 
@@ -15159,7 +14577,6 @@ ref.cpp.i:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_4.dir/build.make external/eigen/test/CMakeFiles/ref_4.dir/ref.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_5.dir/build.make external/eigen/test/CMakeFiles/ref_5.dir/ref.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_6.dir/build.make external/eigen/test/CMakeFiles/ref_6.dir/ref.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_8.dir/build.make external/eigen/test/CMakeFiles/ref_8.dir/ref.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_7.dir/build.make external/eigen/test/CMakeFiles/ref_7.dir/ref.cpp.i
 .PHONY : ref.cpp.i
 
@@ -15174,7 +14591,6 @@ ref.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_4.dir/build.make external/eigen/test/CMakeFiles/ref_4.dir/ref.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_5.dir/build.make external/eigen/test/CMakeFiles/ref_5.dir/ref.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_6.dir/build.make external/eigen/test/CMakeFiles/ref_6.dir/ref.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_8.dir/build.make external/eigen/test/CMakeFiles/ref_8.dir/ref.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/ref_7.dir/build.make external/eigen/test/CMakeFiles/ref_7.dir/ref.cpp.s
 .PHONY : ref.cpp.s
 
@@ -15235,7 +14651,6 @@ rvalue_types.cpp.o:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_2.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_2.dir/rvalue_types.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_3.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_3.dir/rvalue_types.cpp.o
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_4.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_4.dir/rvalue_types.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_5.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_5.dir/rvalue_types.cpp.o
 .PHONY : rvalue_types.cpp.o
 
 rvalue_types.i: rvalue_types.cpp.i
@@ -15247,7 +14662,6 @@ rvalue_types.cpp.i:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_2.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_2.dir/rvalue_types.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_3.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_3.dir/rvalue_types.cpp.i
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_4.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_4.dir/rvalue_types.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_5.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_5.dir/rvalue_types.cpp.i
 .PHONY : rvalue_types.cpp.i
 
 rvalue_types.s: rvalue_types.cpp.s
@@ -15259,7 +14673,6 @@ rvalue_types.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_2.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_2.dir/rvalue_types.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_3.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_3.dir/rvalue_types.cpp.s
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_4.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_4.dir/rvalue_types.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/rvalue_types_5.dir/build.make external/eigen/test/CMakeFiles/rvalue_types_5.dir/rvalue_types.cpp.s
 .PHONY : rvalue_types.cpp.s
 
 schur_complex.o: schur_complex.cpp.o
@@ -15375,12 +14788,9 @@ simplicial_cholesky.o: simplicial_cholesky.cpp.o
 
 # target to build an object file
 simplicial_cholesky.cpp.o:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/simplicial_cholesky.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/simplicial_cholesky.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/simplicial_cholesky.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/simplicial_cholesky.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/simplicial_cholesky.cpp.o
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/simplicial_cholesky.cpp.o
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/simplicial_cholesky.cpp.o
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/simplicial_cholesky.cpp.o
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/simplicial_cholesky.cpp.o
 .PHONY : simplicial_cholesky.cpp.o
 
 simplicial_cholesky.i: simplicial_cholesky.cpp.i
@@ -15388,12 +14798,9 @@ simplicial_cholesky.i: simplicial_cholesky.cpp.i
 
 # target to preprocess a source file
 simplicial_cholesky.cpp.i:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/simplicial_cholesky.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/simplicial_cholesky.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/simplicial_cholesky.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/simplicial_cholesky.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/simplicial_cholesky.cpp.i
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/simplicial_cholesky.cpp.i
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/simplicial_cholesky.cpp.i
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/simplicial_cholesky.cpp.i
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/simplicial_cholesky.cpp.i
 .PHONY : simplicial_cholesky.cpp.i
 
 simplicial_cholesky.s: simplicial_cholesky.cpp.s
@@ -15401,12 +14808,9 @@ simplicial_cholesky.s: simplicial_cholesky.cpp.s
 
 # target to generate assembly for a file
 simplicial_cholesky.cpp.s:
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_11.dir/simplicial_cholesky.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_12.dir/simplicial_cholesky.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_13.dir/simplicial_cholesky.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_21.dir/simplicial_cholesky.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_22.dir/simplicial_cholesky.cpp.s
-	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_23.dir/simplicial_cholesky.cpp.s
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_1.dir/simplicial_cholesky.cpp.s
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_2.dir/simplicial_cholesky.cpp.s
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/build.make external/eigen/test/CMakeFiles/simplicial_cholesky_3.dir/simplicial_cholesky.cpp.s
 .PHONY : simplicial_cholesky.cpp.s
 
 sizeof.o: sizeof.cpp.o
@@ -16249,6 +15653,39 @@ umeyama.cpp.s:
 	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/umeyama_8.dir/build.make external/eigen/test/CMakeFiles/umeyama_8.dir/umeyama.cpp.s
 .PHONY : umeyama.cpp.s
 
+unalignedassert.o: unalignedassert.cpp.o
+.PHONY : unalignedassert.o
+
+# target to build an object file
+unalignedassert.cpp.o:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_1.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_1.dir/unalignedassert.cpp.o
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_2.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_2.dir/unalignedassert.cpp.o
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_3.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_3.dir/unalignedassert.cpp.o
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_4.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_4.dir/unalignedassert.cpp.o
+.PHONY : unalignedassert.cpp.o
+
+unalignedassert.i: unalignedassert.cpp.i
+.PHONY : unalignedassert.i
+
+# target to preprocess a source file
+unalignedassert.cpp.i:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_1.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_1.dir/unalignedassert.cpp.i
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_2.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_2.dir/unalignedassert.cpp.i
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_3.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_3.dir/unalignedassert.cpp.i
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_4.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_4.dir/unalignedassert.cpp.i
+.PHONY : unalignedassert.cpp.i
+
+unalignedassert.s: unalignedassert.cpp.s
+.PHONY : unalignedassert.s
+
+# target to generate assembly for a file
+unalignedassert.cpp.s:
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_1.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_1.dir/unalignedassert.cpp.s
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_2.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_2.dir/unalignedassert.cpp.s
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_3.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_3.dir/unalignedassert.cpp.s
+	cd /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build && $(MAKE) $(MAKESILENT) -f external/eigen/test/CMakeFiles/unalignedassert_4.dir/build.make external/eigen/test/CMakeFiles/unalignedassert_4.dir/unalignedassert.cpp.s
+.PHONY : unalignedassert.cpp.s
+
 unalignedcount.o: unalignedcount.cpp.o
 .PHONY : unalignedcount.o
 
@@ -16480,11 +15917,8 @@ help:
 	@echo "... basicstuff"
 	@echo "... bdcsvd"
 	@echo "... bicgstab"
-	@echo "... blasutil"
 	@echo "... block"
-	@echo "... buildsmoketests"
 	@echo "... cholesky"
-	@echo "... commainitializer"
 	@echo "... conjugate_gradient"
 	@echo "... conservative_resize"
 	@echo "... constructor"
@@ -16572,6 +16006,7 @@ help:
 	@echo "... symbolic_index"
 	@echo "... triangular"
 	@echo "... umeyama"
+	@echo "... unalignedassert"
 	@echo "... upperbidiagonalization"
 	@echo "... vectorization_logic"
 	@echo "... vectorwiseop"
@@ -16595,8 +16030,6 @@ help:
 	@echo "... array_cwise_4"
 	@echo "... array_cwise_5"
 	@echo "... array_cwise_6"
-	@echo "... array_cwise_7"
-	@echo "... array_cwise_8"
 	@echo "... array_for_matrix_1"
 	@echo "... array_for_matrix_2"
 	@echo "... array_for_matrix_3"
@@ -16629,7 +16062,6 @@ help:
 	@echo "... basicstuff_5"
 	@echo "... basicstuff_6"
 	@echo "... basicstuff_7"
-	@echo "... basicstuff_8"
 	@echo "... bdcsvd_1"
 	@echo "... bdcsvd_10"
 	@echo "... bdcsvd_101"
@@ -16642,18 +16074,9 @@ help:
 	@echo "... bdcsvd_7"
 	@echo "... bdcsvd_8"
 	@echo "... bdcsvd_9"
-	@echo "... bfloat16_float"
 	@echo "... bicgstab_1"
 	@echo "... bicgstab_2"
 	@echo "... bicgstab_3"
-	@echo "... blasutil_1"
-	@echo "... blasutil_2"
-	@echo "... blasutil_3"
-	@echo "... blasutil_4"
-	@echo "... blasutil_5"
-	@echo "... blasutil_6"
-	@echo "... blasutil_7"
-	@echo "... blasutil_8"
 	@echo "... block_1"
 	@echo "... block_2"
 	@echo "... block_3"
@@ -16672,8 +16095,7 @@ help:
 	@echo "... cholesky_7"
 	@echo "... cholesky_8"
 	@echo "... cholesky_9"
-	@echo "... commainitializer_1"
-	@echo "... commainitializer_2"
+	@echo "... commainitializer"
 	@echo "... conjugate_gradient_1"
 	@echo "... conjugate_gradient_2"
 	@echo "... conjugate_gradient_3"
@@ -16839,7 +16261,6 @@ help:
 	@echo "... inverse_6"
 	@echo "... inverse_7"
 	@echo "... inverse_8"
-	@echo "... io"
 	@echo "... is_same_dense"
 	@echo "... jacobi_1"
 	@echo "... jacobi_2"
@@ -16946,20 +16367,11 @@ help:
 	@echo "... num_dimensions"
 	@echo "... numext"
 	@echo "... packetmath_1"
-	@echo "... packetmath_10"
-	@echo "... packetmath_11"
-	@echo "... packetmath_12"
-	@echo "... packetmath_13"
-	@echo "... packetmath_14"
-	@echo "... packetmath_15"
 	@echo "... packetmath_2"
 	@echo "... packetmath_3"
 	@echo "... packetmath_4"
 	@echo "... packetmath_5"
 	@echo "... packetmath_6"
-	@echo "... packetmath_7"
-	@echo "... packetmath_8"
-	@echo "... packetmath_9"
 	@echo "... permutationmatrices_1"
 	@echo "... permutationmatrices_2"
 	@echo "... permutationmatrices_3"
@@ -16979,15 +16391,11 @@ help:
 	@echo "... product_extra_7"
 	@echo "... product_extra_8"
 	@echo "... product_large_1"
-	@echo "... product_large_10"
 	@echo "... product_large_2"
 	@echo "... product_large_3"
 	@echo "... product_large_4"
 	@echo "... product_large_5"
 	@echo "... product_large_6"
-	@echo "... product_large_7"
-	@echo "... product_large_8"
-	@echo "... product_large_9"
 	@echo "... product_mmtr_1"
 	@echo "... product_mmtr_2"
 	@echo "... product_mmtr_3"
@@ -17023,7 +16431,6 @@ help:
 	@echo "... product_small_6"
 	@echo "... product_small_7"
 	@echo "... product_small_8"
-	@echo "... product_small_9"
 	@echo "... product_symm_1"
 	@echo "... product_symm_2"
 	@echo "... product_symm_3"
@@ -17130,14 +16537,12 @@ help:
 	@echo "... ref_5"
 	@echo "... ref_6"
 	@echo "... ref_7"
-	@echo "... ref_8"
 	@echo "... reshape"
 	@echo "... resize"
 	@echo "... rvalue_types_1"
 	@echo "... rvalue_types_2"
 	@echo "... rvalue_types_3"
 	@echo "... rvalue_types_4"
-	@echo "... rvalue_types_5"
 	@echo "... schur_complex_1"
 	@echo "... schur_complex_2"
 	@echo "... schur_complex_3"
@@ -17153,12 +16558,9 @@ help:
 	@echo "... selfadjoint_3"
 	@echo "... selfadjoint_4"
 	@echo "... selfadjoint_5"
-	@echo "... simplicial_cholesky_11"
-	@echo "... simplicial_cholesky_12"
-	@echo "... simplicial_cholesky_13"
-	@echo "... simplicial_cholesky_21"
-	@echo "... simplicial_cholesky_22"
-	@echo "... simplicial_cholesky_23"
+	@echo "... simplicial_cholesky_1"
+	@echo "... simplicial_cholesky_2"
+	@echo "... simplicial_cholesky_3"
 	@echo "... sizeof"
 	@echo "... sizeoverflow"
 	@echo "... smallvectors"
@@ -17257,6 +16659,10 @@ help:
 	@echo "... umeyama_6"
 	@echo "... umeyama_7"
 	@echo "... umeyama_8"
+	@echo "... unalignedassert_1"
+	@echo "... unalignedassert_2"
+	@echo "... unalignedassert_3"
+	@echo "... unalignedassert_4"
 	@echo "... unalignedcount"
 	@echo "... upperbidiagonalization_1"
 	@echo "... upperbidiagonalization_2"
@@ -17312,15 +16718,9 @@ help:
 	@echo "... bdcsvd.o"
 	@echo "... bdcsvd.i"
 	@echo "... bdcsvd.s"
-	@echo "... bfloat16_float.o"
-	@echo "... bfloat16_float.i"
-	@echo "... bfloat16_float.s"
 	@echo "... bicgstab.o"
 	@echo "... bicgstab.i"
 	@echo "... bicgstab.s"
-	@echo "... blasutil.o"
-	@echo "... blasutil.i"
-	@echo "... blasutil.s"
 	@echo "... block.o"
 	@echo "... block.i"
 	@echo "... block.s"
@@ -17441,9 +16841,6 @@ help:
 	@echo "... inverse.o"
 	@echo "... inverse.i"
 	@echo "... inverse.s"
-	@echo "... io.o"
-	@echo "... io.i"
-	@echo "... io.s"
 	@echo "... is_same_dense.o"
 	@echo "... is_same_dense.i"
 	@echo "... is_same_dense.s"
@@ -17663,6 +17060,9 @@ help:
 	@echo "... umeyama.o"
 	@echo "... umeyama.i"
 	@echo "... umeyama.s"
+	@echo "... unalignedassert.o"
+	@echo "... unalignedassert.i"
+	@echo "... unalignedassert.s"
 	@echo "... unalignedcount.o"
 	@echo "... unalignedcount.i"
 	@echo "... unalignedcount.s"

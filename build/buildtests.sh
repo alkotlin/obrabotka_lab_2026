@@ -19,8 +19,8 @@ first_aligned
 type_alias
 nullary
 mixingtypes
-io
 packetmath
+unalignedassert
 vectorization_logic
 basicstuff
 constructor
@@ -133,11 +133,9 @@ ctorleak
 mpl2only
 inplace_decomposition
 half_float
-bfloat16_float
 array_of_string
 num_dimensions
 stl_iterators
-blasutil
 fastmath
 NonLinearOptimization
 NumericalDiff
@@ -158,12 +156,10 @@ splines
 gmres
 dgmres
 minres
-idrs
 levenberg_marquardt
 kronecker_product
 bessel_functions
 special_functions
-special_packetmath
 "
 targets_to_make=$(echo "$TESTSLIST" | grep -E "$1" | xargs echo)
 

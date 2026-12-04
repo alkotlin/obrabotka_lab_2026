@@ -36,6 +36,9 @@ BLAS_acml_LIBRARY:FILEPATH=BLAS_acml_LIBRARY-NOTFOUND
 BLAS_acml_mp_LIBRARY:FILEPATH=BLAS_acml_mp_LIBRARY-NOTFOUND
 
 //Path to a library.
+BLAS_armpl_lp64_LIBRARY:FILEPATH=BLAS_armpl_lp64_LIBRARY-NOTFOUND
+
+//Path to a library.
 BLAS_blas_LIBRARY:FILEPATH=BLAS_blas_LIBRARY-NOTFOUND
 
 //Path to a library.
@@ -48,7 +51,16 @@ BLAS_blas_MAC_LIBRARY:FILEPATH=BLAS_blas_MAC_LIBRARY-NOTFOUND
 BLAS_blas_WINDOWS_LIBRARY:FILEPATH=BLAS_blas_WINDOWS_LIBRARY-NOTFOUND
 
 //Path to a library.
+BLAS_blastrampoline_LIBRARY:FILEPATH=BLAS_blastrampoline_LIBRARY-NOTFOUND
+
+//Path to a library.
+BLAS_blis_LIBRARY:FILEPATH=BLAS_blis_LIBRARY-NOTFOUND
+
+//Path to a library.
 BLAS_complib.sgimath_LIBRARY:FILEPATH=BLAS_complib.sgimath_LIBRARY-NOTFOUND
+
+//Path to a library.
+BLAS_complib_sgimath_LIBRARY:FILEPATH=BLAS_complib_sgimath_LIBRARY-NOTFOUND
 
 //Path to a library.
 BLAS_cxml_LIBRARY:FILEPATH=BLAS_cxml_LIBRARY-NOTFOUND
@@ -63,6 +75,9 @@ BLAS_eigen_blas_LIBRARY:FILEPATH=BLAS_eigen_blas_LIBRARY-NOTFOUND
 BLAS_eigen_blas_static_LIBRARY:FILEPATH=BLAS_eigen_blas_static_LIBRARY-NOTFOUND
 
 //Path to a library.
+BLAS_eml_LIBRARY:FILEPATH=BLAS_eml_LIBRARY-NOTFOUND
+
+//Path to a library.
 BLAS_essl_LIBRARY:FILEPATH=BLAS_essl_LIBRARY-NOTFOUND
 
 //Path to a library.
@@ -70,6 +85,12 @@ BLAS_esslsmp_LIBRARY:FILEPATH=BLAS_esslsmp_LIBRARY-NOTFOUND
 
 //Path to a library.
 BLAS_f77blas_LIBRARY:FILEPATH=BLAS_f77blas_LIBRARY-NOTFOUND
+
+//Path to a library.
+BLAS_fjlapack_LIBRARY:FILEPATH=BLAS_fjlapack_LIBRARY-NOTFOUND
+
+//Path to a library.
+BLAS_flexiblas_LIBRARY:FILEPATH=BLAS_flexiblas_LIBRARY-NOTFOUND
 
 //Path to a library.
 BLAS_goto2_LIBRARY:FILEPATH=BLAS_goto2_LIBRARY-NOTFOUND
@@ -93,10 +114,16 @@ BLAS_mkl_intel_LIBRARY:FILEPATH=BLAS_mkl_intel_LIBRARY-NOTFOUND
 BLAS_mkl_intel_lp64_LIBRARY:FILEPATH=BLAS_mkl_intel_lp64_LIBRARY-NOTFOUND
 
 //Path to a library.
+BLAS_mkl_rt_LIBRARY:FILEPATH=BLAS_mkl_rt_LIBRARY-NOTFOUND
+
+//Path to a library.
 BLAS_openblas_LIBRARY:FILEPATH=BLAS_openblas_LIBRARY-NOTFOUND
 
 //Path to a library.
 BLAS_refblas_LIBRARY:FILEPATH=BLAS_refblas_LIBRARY-NOTFOUND
+
+//Path to a library.
+BLAS_scs_LIBRARY:FILEPATH=BLAS_scs_LIBRARY-NOTFOUND
 
 //Path to a library.
 BLAS_scsl_LIBRARY:FILEPATH=BLAS_scsl_LIBRARY-NOTFOUND
@@ -316,6 +343,8 @@ CMAKE_OBJCOPY:FILEPATH=/usr/bin/llvm-objcopy-21
 //Path to a program.
 CMAKE_OBJDUMP:FILEPATH=/usr/bin/llvm-objdump-21
 
+CMAKE_POLICY_VERSION_MINIMUM:STRING=3.5
+
 //Value Computed by CMake
 CMAKE_PROJECT_COMPAT_VERSION:STATIC=
 
@@ -512,7 +541,7 @@ DART_TESTING_TIMEOUT:STRING=1500
 //Build benchmark suite
 EIGEN_BUILD_BTL:BOOL=OFF
 
-//Enable creation of Eigen documentation
+//Disable Eigen docs
 EIGEN_BUILD_DOC:BOOL=OFF
 
 //Build pkg-config .pc file for Eigen
@@ -536,6 +565,9 @@ EIGEN_DEBUG_ASSERTS:BOOL=OFF
 
 //Use row-major as default matrix storage order
 EIGEN_DEFAULT_TO_ROW_MAJOR:BOOL=OFF
+
+//Build internal documentation
+EIGEN_INTERNAL_DOCUMENTATION:BOOL=OFF
 
 //Disable checking of assertions using exceptions
 EIGEN_NO_ASSERTION_CHECKING:BOOL=OFF
@@ -563,6 +595,9 @@ EIGEN_TEST_AVX512:BOOL=OFF
 
 //Enable/Disable AVX512DQ in tests/examples
 EIGEN_TEST_AVX512DQ:BOOL=OFF
+
+//Test building the doxygen documentation
+EIGEN_TEST_BUILD_DOCUMENTATION:BOOL=OFF
 
 //Options passed to the build command of unit tests
 EIGEN_TEST_BUILD_FLAGS:STRING=
@@ -624,6 +659,9 @@ EIGEN_TEST_NO_EXPLICIT_ALIGNMENT:BOOL=OFF
 
 //Disable explicit vectorization in tests/examples
 EIGEN_TEST_NO_EXPLICIT_VECTORIZATION:BOOL=OFF
+
+//Disable OpenGL support in unit tests
+EIGEN_TEST_NO_OPENGL:BOOL=OFF
 
 //Enable OpenGL support in unit tests
 EIGEN_TEST_OPENGL:BOOL=OFF
@@ -689,6 +727,15 @@ EigenDemos_IS_TOP_LEVEL:STATIC=OFF
 EigenDemos_SOURCE_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/demos
 
 //Value Computed by CMake
+EigenDoc_BINARY_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/doc
+
+//Value Computed by CMake
+EigenDoc_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+EigenDoc_SOURCE_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/doc
+
+//Value Computed by CMake
 EigenLapack_BINARY_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/external/eigen/lapack
 
 //Value Computed by CMake
@@ -697,20 +744,97 @@ EigenLapack_IS_TOP_LEVEL:STATIC=OFF
 //Value Computed by CMake
 EigenLapack_SOURCE_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/lapack
 
+//Directory under which to collect all populated content
+FETCHCONTENT_BASE_DIR:PATH=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps
+
+//Disables all attempts to download or update content and assumes
+// source dirs already exist
+FETCHCONTENT_FULLY_DISCONNECTED:BOOL=OFF
+
+//Enables QUIET option for all content population
+FETCHCONTENT_QUIET:BOOL=ON
+
+//When not empty, overrides where to find pre-populated content
+// for matplotplusplus
+FETCHCONTENT_SOURCE_DIR_MATPLOTPLUSPLUS:PATH=
+
+//Enables UPDATE_DISCONNECTED behavior for all content population
+FETCHCONTENT_UPDATES_DISCONNECTED:BOOL=OFF
+
+//Enables UPDATE_DISCONNECTED behavior just for population of matplotplusplus
+FETCHCONTENT_UPDATES_DISCONNECTED_MATPLOTPLUSPLUS:BOOL=OFF
+
 //Path to a library.
 FFTWF_LIB:FILEPATH=FFTWF_LIB-NOTFOUND
 
 //Path to a library.
 FFTWL_LIB:FILEPATH=FFTWL_LIB-NOTFOUND
 
+//Path to a library.
+FFTW_DOUBLE_LIB:FILEPATH=FFTW_DOUBLE_LIB-NOTFOUND
+
+//Path to a library.
+FFTW_DOUBLE_OPENMP_LIB:FILEPATH=FFTW_DOUBLE_OPENMP_LIB-NOTFOUND
+
+//Path to a library.
+FFTW_DOUBLE_THREADS_LIB:FILEPATH=FFTW_DOUBLE_THREADS_LIB-NOTFOUND
+
+//Path to a library.
+FFTW_FLOAT_LIB:FILEPATH=FFTW_FLOAT_LIB-NOTFOUND
+
+//Path to a library.
+FFTW_FLOAT_OPENMP_LIB:FILEPATH=FFTW_FLOAT_OPENMP_LIB-NOTFOUND
+
+//Path to a library.
+FFTW_FLOAT_THREADS_LIB:FILEPATH=FFTW_FLOAT_THREADS_LIB-NOTFOUND
+
 //Path to a file.
 FFTW_INCLUDES:PATH=FFTW_INCLUDES-NOTFOUND
+
+//Path to a file.
+FFTW_INCLUDE_DIRS:PATH=FFTW_INCLUDE_DIRS-NOTFOUND
 
 //Path to a library.
 FFTW_LIB:FILEPATH=FFTW_LIB-NOTFOUND
 
+//Path to a library.
+FFTW_LONGDOUBLE_LIB:FILEPATH=FFTW_LONGDOUBLE_LIB-NOTFOUND
+
+//Path to a library.
+FFTW_LONGDOUBLE_OPENMP_LIB:FILEPATH=FFTW_LONGDOUBLE_OPENMP_LIB-NOTFOUND
+
+//Path to a library.
+FFTW_LONGDOUBLE_THREADS_LIB:FILEPATH=FFTW_LONGDOUBLE_THREADS_LIB-NOTFOUND
+
 //Path to a program.
 GITCOMMAND:FILEPATH=/usr/bin/git
+
+//Git command line client
+GIT_EXECUTABLE:FILEPATH=/usr/bin/git
+
+//Path to a library.
+GLEW_GLEW_LIBRARY:FILEPATH=GLEW_GLEW_LIBRARY-NOTFOUND
+
+//Path to a file.
+GLEW_INCLUDE_DIR:PATH=GLEW_INCLUDE_DIR-NOTFOUND
+
+//Path to a file.
+GLUT_INCLUDE_DIR:PATH=GLUT_INCLUDE_DIR-NOTFOUND
+
+//Path to a library.
+GLUT_Xi_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libXi.so
+
+//Path to a library.
+GLUT_Xmu_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libXmu.so
+
+//Path to a library.
+GLUT_glut_LIBRARY:FILEPATH=GLUT_glut_LIBRARY-NOTFOUND
+
+//Path to a file.
+GMP_INCLUDES:PATH=GMP_INCLUDES-NOTFOUND
+
+//Path to a library.
+GMP_LIBRARIES:FILEPATH=GMP_LIBRARIES-NOTFOUND
 
 //Path to a file.
 GOOGLEHASH_INCLUDES:PATH=GOOGLEHASH_INCLUDES-NOTFOUND
@@ -729,6 +853,15 @@ HWLOC_hwloc_LIBRARY:FILEPATH=HWLOC_hwloc_LIBRARY-NOTFOUND
 INCLUDE_INSTALL_DIR:PATH=include/eigen3
 
 //Path to a file.
+JPEG_INCLUDE_DIR:PATH=JPEG_INCLUDE_DIR-NOTFOUND
+
+//Path to a library.
+JPEG_LIBRARY_DEBUG:FILEPATH=JPEG_LIBRARY_DEBUG-NOTFOUND
+
+//Path to a library.
+JPEG_LIBRARY_RELEASE:FILEPATH=JPEG_LIBRARY_RELEASE-NOTFOUND
+
+//Path to a file.
 KLU_INCLUDES:PATH=KLU_INCLUDES-NOTFOUND
 
 //Path to a library.
@@ -736,6 +869,58 @@ KLU_LIBRARIES:FILEPATH=KLU_LIBRARIES-NOTFOUND
 
 //Command to build the project
 MAKECOMMAND:STRING=/usr/bin/cmake --build . --config "${CTEST_CONFIGURATION_TYPE}"
+
+MATPLOTPLUSPLUS_BUILD_EXAMPLES:BOOL=OFF
+
+MATPLOTPLUSPLUS_BUILD_SHARED_LIBS:BOOL=OFF
+
+MATPLOTPLUSPLUS_BUILD_TESTS:BOOL=OFF
+
+//Build examples
+MATPLOTPP_BUILD_EXAMPLES:BOOL=OFF
+
+//Compile target with the experimental OpenGL backend
+MATPLOTPP_BUILD_EXPERIMENTAL_OPENGL_BACKEND:BOOL=OFF
+
+//Bypass show() commands and save figures as .svg at destruction
+MATPLOTPP_BUILD_FOR_DOCUMENTATION_IMAGES:BOOL=OFF
+
+//Compile the high resolution maps for geoplots
+MATPLOTPP_BUILD_HIGH_RESOLUTION_WORLD_MAP:BOOL=ON
+
+//Build installer target
+MATPLOTPP_BUILD_INSTALLER:BOOL=OFF
+
+//Build package
+MATPLOTPP_BUILD_PACKAGE:BOOL=OFF
+
+//Build shared libraries
+MATPLOTPP_BUILD_SHARED_LIBS:BOOL=OFF
+
+//Build tests
+MATPLOTPP_BUILD_TESTS:BOOL=OFF
+
+//Add compiler flags to use exceptions.
+MATPLOTPP_BUILD_WITH_EXCEPTIONS:BOOL=ON
+
+//Accept utf-8 in MSVC by default.
+MATPLOTPP_BUILD_WITH_MSVC_HACKS:BOOL=ON
+
+//Use pedantic warnings. This is useful for developers because
+// many of these warnings will be in continuous integration anyway.
+MATPLOTPP_BUILD_WITH_PEDANTIC_WARNINGS:BOOL=ON
+
+//Use pedantic warnings.
+MATPLOTPP_BUILD_WITH_SANITIZERS:BOOL=ON
+
+//Accept utf-8 in MSVC by default.
+MATPLOTPP_BUILD_WITH_UTF8:BOOL=ON
+
+//Use system-provided CImg.h instead of bundled
+MATPLOTPP_WITH_SYSTEM_CIMG:BOOL=OFF
+
+//Use system-provided nodesoup instead of bundled
+MATPLOTPP_WITH_SYSTEM_NODESOUP:BOOL=OFF
 
 //Path to the memory checking command, used for memory error detection.
 MEMORYCHECK_COMMAND:FILEPATH=MEMORYCHECK_COMMAND-NOTFOUND
@@ -753,6 +938,15 @@ MPFR_LIBRARIES:FILEPATH=MPFR_LIBRARIES-NOTFOUND
 M_LIBRARY:FILEPATH=/lib/x86_64-linux-gnu/libm.so
 
 //Value Computed by CMake
+Matplot++_BINARY_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-build
+
+//Value Computed by CMake
+Matplot++_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+Matplot++_SOURCE_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src
+
+//Value Computed by CMake
 MyProject_BINARY_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build
 
 //Value Computed by CMake
@@ -766,6 +960,50 @@ OMP_gomp_LIBRARY:FILEPATH=/usr/lib/gcc/x86_64-linux-gnu/15/libgomp.so
 
 //Path to a library.
 OMP_iomp5_LIBRARY:FILEPATH=OMP_iomp5_LIBRARY-NOTFOUND
+
+OPENCV_FOUND:BOOL=FALSE
+
+//Path to a file.
+OPENGL_EGL_INCLUDE_DIR:PATH=/usr/include
+
+//Path to a file.
+OPENGL_GLES2_INCLUDE_DIR:PATH=/usr/include
+
+//Path to a file.
+OPENGL_GLES3_INCLUDE_DIR:PATH=/usr/include
+
+//Path to a file.
+OPENGL_GLU_INCLUDE_DIR:PATH=OPENGL_GLU_INCLUDE_DIR-NOTFOUND
+
+//Path to a file.
+OPENGL_GLX_INCLUDE_DIR:PATH=/usr/include
+
+//Path to a file.
+OPENGL_INCLUDE_DIR:PATH=/usr/include
+
+//Path to a library.
+OPENGL_egl_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libEGL.so
+
+//Path to a library.
+OPENGL_gl_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libGL.so
+
+//Path to a library.
+OPENGL_gles2_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libGLESv2.so
+
+//Path to a library.
+OPENGL_gles3_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libGLESv2.so
+
+//Path to a library.
+OPENGL_glu_LIBRARY:FILEPATH=OPENGL_glu_LIBRARY-NOTFOUND
+
+//Path to a library.
+OPENGL_glx_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libGLX.so
+
+//Path to a library.
+OPENGL_opengl_LIBRARY:FILEPATH=OPENGL_opengl_LIBRARY-NOTFOUND
+
+//Path to a file.
+OPENGL_xmesa_INCLUDE_DIR:PATH=OPENGL_xmesa_INCLUDE_DIR-NOTFOUND
 
 //Build and run library benchmarks
 OPENXLSX_BUILD_BENCHMARKS:BOOL=OFF
@@ -785,6 +1023,10 @@ OPENXLSX_CREATE_DOCS:BOOL=OFF
 
 //Set the library type to SHARED or STATIC
 OPENXLSX_LIBRARY_TYPE:STRING=SHARED
+
+OpenCV_CONFIG_PATH:FILEPATH=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/_deps/matplotplusplus-src/cmake
+
+OpenCV_FOUND:BOOL=FALSE
 
 //CXX compiler flags for OpenMP parallelization
 OpenMP_CXX_FLAGS:STRING=NOTFOUND
@@ -816,8 +1058,8 @@ OpenXLSX_IS_TOP_LEVEL:STATIC=OFF
 //Value Computed by CMake
 OpenXLSX_SOURCE_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/OpenXLSX
 
-//Installation directory of PASTIX library
-PASTIX_DIR:PATH=
+//The directory containing a CMake configuration file for PASTIX.
+PASTIX_DIR:PATH=PASTIX_DIR-NOTFOUND
 
 //Path to a library.
 PASTIX_M_m_LIBRARY:FILEPATH=/usr/lib/x86_64-linux-gnu/libm.so
@@ -837,6 +1079,15 @@ PKG_CONFIG_ARGN:STRING=
 
 //pkg-config executable
 PKG_CONFIG_EXECUTABLE:FILEPATH=/usr/bin/pkg-config
+
+//Path to a library.
+PNG_LIBRARY_DEBUG:FILEPATH=PNG_LIBRARY_DEBUG-NOTFOUND
+
+//Path to a library.
+PNG_LIBRARY_RELEASE:FILEPATH=/usr/lib/x86_64-linux-gnu/libpng.so
+
+//Path to a file.
+PNG_PNG_INCLUDE_DIR:PATH=/usr/include
 
 QT_QMAKE_EXECUTABLE:FILEPATH=NOTFOUND
 
@@ -859,10 +1110,31 @@ SUPERLU_INCLUDES:PATH=SUPERLU_INCLUDES-NOTFOUND
 SUPERLU_LIBRARIES:FILEPATH=SUPERLU_LIBRARIES-NOTFOUND
 
 //Path to a file.
+TIFF_INCLUDE_DIR:PATH=TIFF_INCLUDE_DIR-NOTFOUND
+
+//Path to a library.
+TIFF_LIBRARY_DEBUG:FILEPATH=TIFF_LIBRARY_DEBUG-NOTFOUND
+
+//Path to a library.
+TIFF_LIBRARY_RELEASE:FILEPATH=TIFF_LIBRARY_RELEASE-NOTFOUND
+
+//The directory containing a CMake configuration file for Tiff.
+Tiff_DIR:PATH=Tiff_DIR-NOTFOUND
+
+//Path to a file.
 UMFPACK_INCLUDES:PATH=UMFPACK_INCLUDES-NOTFOUND
 
 //Path to a library.
 UMFPACK_LIBRARIES:FILEPATH=UMFPACK_LIBRARIES-NOTFOUND
+
+//Path to a file.
+ZLIB_INCLUDE_DIR:PATH=/usr/include
+
+//Path to a library.
+ZLIB_LIBRARY_DEBUG:FILEPATH=ZLIB_LIBRARY_DEBUG-NOTFOUND
+
+//Path to a library.
+ZLIB_LIBRARY_RELEASE:FILEPATH=/usr/lib/x86_64-linux-gnu/libz.so
 
 //Dependencies for the target
 eigen_lapack_LIB_DEPENDS:STATIC=general;eigen_blas;
@@ -875,6 +1147,9 @@ lsqcpp_IS_TOP_LEVEL:STATIC=OFF
 
 //Value Computed by CMake
 lsqcpp_SOURCE_DIR:STATIC=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/least-squares-cpp
+
+//The directory containing a CMake configuration file for nvpl.
+nvpl_DIR:PATH=nvpl_DIR-NOTFOUND
 
 
 ########################
@@ -891,10 +1166,14 @@ BLAS_Accelerate_LIBRARY-ADVANCED:INTERNAL=1
 BLAS_DIR-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_VERBOSE
 BLAS_VERBOSE-ADVANCED:INTERNAL=1
+//Have function sgemm_
+BLAS_WORKS:INTERNAL=
 //ADVANCED property for variable: BLAS_acml_LIBRARY
 BLAS_acml_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_acml_mp_LIBRARY
 BLAS_acml_mp_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_armpl_lp64_LIBRARY
+BLAS_armpl_lp64_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_blas_LIBRARY
 BLAS_blas_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_blas_LINUX_LIBRARY
@@ -903,8 +1182,14 @@ BLAS_blas_LINUX_LIBRARY-ADVANCED:INTERNAL=1
 BLAS_blas_MAC_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_blas_WINDOWS_LIBRARY
 BLAS_blas_WINDOWS_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_blastrampoline_LIBRARY
+BLAS_blastrampoline_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_blis_LIBRARY
+BLAS_blis_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_complib.sgimath_LIBRARY
 BLAS_complib.sgimath_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_complib_sgimath_LIBRARY
+BLAS_complib_sgimath_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_cxml_LIBRARY
 BLAS_cxml_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_dxml_LIBRARY
@@ -913,12 +1198,18 @@ BLAS_dxml_LIBRARY-ADVANCED:INTERNAL=1
 BLAS_eigen_blas_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_eigen_blas_static_LIBRARY
 BLAS_eigen_blas_static_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_eml_LIBRARY
+BLAS_eml_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_essl_LIBRARY
 BLAS_essl_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_esslsmp_LIBRARY
 BLAS_esslsmp_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_f77blas_LIBRARY
 BLAS_f77blas_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_fjlapack_LIBRARY
+BLAS_fjlapack_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_flexiblas_LIBRARY
+BLAS_flexiblas_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_goto2_LIBRARY
 BLAS_goto2_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_mkl.h_DIRS
@@ -933,10 +1224,14 @@ BLAS_mkl_ia32_LIBRARY-ADVANCED:INTERNAL=1
 BLAS_mkl_intel_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_mkl_intel_lp64_LIBRARY
 BLAS_mkl_intel_lp64_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_mkl_rt_LIBRARY
+BLAS_mkl_rt_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_openblas_LIBRARY
 BLAS_openblas_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_refblas_LIBRARY
 BLAS_refblas_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: BLAS_scs_LIBRARY
+BLAS_scs_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_scsl_LIBRARY
 BLAS_scsl_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: BLAS_sgemm_LIBRARY
@@ -1099,7 +1394,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=19
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=30
 //ADVANCED property for variable: CMAKE_OBJCOPY
 CMAKE_OBJCOPY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_OBJDUMP
@@ -1294,18 +1589,64 @@ EIGEN_TEST_EIGEN2-ADVANCED:INTERNAL=1
 FFTWF_LIB-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: FFTWL_LIB
 FFTWL_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_DOUBLE_LIB
+FFTW_DOUBLE_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_DOUBLE_OPENMP_LIB
+FFTW_DOUBLE_OPENMP_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_DOUBLE_THREADS_LIB
+FFTW_DOUBLE_THREADS_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_FLOAT_LIB
+FFTW_FLOAT_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_FLOAT_OPENMP_LIB
+FFTW_FLOAT_OPENMP_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_FLOAT_THREADS_LIB
+FFTW_FLOAT_THREADS_LIB-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: FFTW_INCLUDES
 FFTW_INCLUDES-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_INCLUDE_DIRS
+FFTW_INCLUDE_DIRS-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: FFTW_LIB
 FFTW_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_LONGDOUBLE_LIB
+FFTW_LONGDOUBLE_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_LONGDOUBLE_OPENMP_LIB
+FFTW_LONGDOUBLE_OPENMP_LIB-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: FFTW_LONGDOUBLE_THREADS_LIB
+FFTW_LONGDOUBLE_THREADS_LIB-ADVANCED:INTERNAL=1
+//Details about finding OpenGL
+FIND_PACKAGE_MESSAGE_DETAILS_OpenGL:INTERNAL=[/usr/lib/x86_64-linux-gnu/libGL.so][/usr/include][ ][v()]
+//Details about finding PNG
+FIND_PACKAGE_MESSAGE_DETAILS_PNG:INTERNAL=[/usr/lib/x86_64-linux-gnu/libpng.so][/usr/include][v1.6.57()]
 //Details about finding PkgConfig
 FIND_PACKAGE_MESSAGE_DETAILS_PkgConfig:INTERNAL=[/usr/bin/pkg-config][v2.5.1()]
 //Details about finding Threads
 FIND_PACKAGE_MESSAGE_DETAILS_Threads:INTERNAL=[TRUE][v()]
+//Details about finding ZLIB
+FIND_PACKAGE_MESSAGE_DETAILS_ZLIB:INTERNAL=[/usr/lib/x86_64-linux-gnu/libz.so][/usr/include][ ][v1.3.1()]
 //ADVANCED property for variable: GITCOMMAND
 GITCOMMAND-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GIT_EXECUTABLE
+GIT_EXECUTABLE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GLEW_GLEW_LIBRARY
+GLEW_GLEW_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GLEW_INCLUDE_DIR
+GLEW_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GLUT_INCLUDE_DIR
+GLUT_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GLUT_Xi_LIBRARY
+GLUT_Xi_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GLUT_Xmu_LIBRARY
+GLUT_Xmu_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GLUT_glut_LIBRARY
+GLUT_glut_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GMP_INCLUDES
+GMP_INCLUDES-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: GMP_LIBRARIES
+GMP_LIBRARIES-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: GOOGLEHASH_INCLUDES
 GOOGLEHASH_INCLUDES-ADVANCED:INTERNAL=1
+//Have symbol __fbufsize
+HAVE_FBUFSIZE:INTERNAL=1
 HWLOC_CFLAGS:INTERNAL=
 HWLOC_CFLAGS_I:INTERNAL=
 HWLOC_CFLAGS_OTHER:INTERNAL=
@@ -1337,6 +1678,12 @@ HWLOC_hwloc_LIBDIR:INTERNAL=
 HWLOC_hwloc_LIBRARY-ADVANCED:INTERNAL=1
 HWLOC_hwloc_PREFIX:INTERNAL=
 HWLOC_hwloc_VERSION:INTERNAL=
+//ADVANCED property for variable: JPEG_INCLUDE_DIR
+JPEG_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: JPEG_LIBRARY_DEBUG
+JPEG_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: JPEG_LIBRARY_RELEASE
+JPEG_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: KLU_INCLUDES
 KLU_INCLUDES-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: KLU_LIBRARIES
@@ -1357,6 +1704,34 @@ M_LIBRARY-ADVANCED:INTERNAL=1
 OMP_gomp_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: OMP_iomp5_LIBRARY
 OMP_iomp5_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_EGL_INCLUDE_DIR
+OPENGL_EGL_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_GLES2_INCLUDE_DIR
+OPENGL_GLES2_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_GLES3_INCLUDE_DIR
+OPENGL_GLES3_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_GLU_INCLUDE_DIR
+OPENGL_GLU_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_GLX_INCLUDE_DIR
+OPENGL_GLX_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_INCLUDE_DIR
+OPENGL_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_egl_LIBRARY
+OPENGL_egl_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_gl_LIBRARY
+OPENGL_gl_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_gles2_LIBRARY
+OPENGL_gles2_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_gles3_LIBRARY
+OPENGL_gles3_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_glu_LIBRARY
+OPENGL_glu_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_glx_LIBRARY
+OPENGL_glx_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_opengl_LIBRARY
+OPENGL_opengl_LIBRARY-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: OPENGL_xmesa_INCLUDE_DIR
+OPENGL_xmesa_INCLUDE_DIR-ADVANCED:INTERNAL=1
 //Result of TRY_COMPILE
 OpenMP_COMPILE_RESULT_CXX_Xclang fopenmp:INTERNAL=FALSE
 //Result of TRY_COMPILE
@@ -1385,6 +1760,35 @@ OpenMP_C_LIB_NAMES-ADVANCED:INTERNAL=1
 PASTIX_M_m_LIBRARY-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: PASTIX_RT_rt_LIBRARY
 PASTIX_RT_rt_LIBRARY-ADVANCED:INTERNAL=1
+PC_GLUT_CFLAGS:INTERNAL=
+PC_GLUT_CFLAGS_I:INTERNAL=
+PC_GLUT_CFLAGS_OTHER:INTERNAL=
+PC_GLUT_FOUND:INTERNAL=
+PC_GLUT_INCLUDEDIR:INTERNAL=
+PC_GLUT_LIBDIR:INTERNAL=
+PC_GLUT_LIBS:INTERNAL=
+PC_GLUT_LIBS_L:INTERNAL=
+PC_GLUT_LIBS_OTHER:INTERNAL=
+PC_GLUT_LIBS_PATHS:INTERNAL=
+PC_GLUT_MODULE_NAME:INTERNAL=
+PC_GLUT_PREFIX:INTERNAL=
+PC_GLUT_STATIC_CFLAGS:INTERNAL=
+PC_GLUT_STATIC_CFLAGS_I:INTERNAL=
+PC_GLUT_STATIC_CFLAGS_OTHER:INTERNAL=
+PC_GLUT_STATIC_LIBDIR:INTERNAL=
+PC_GLUT_STATIC_LIBS:INTERNAL=
+PC_GLUT_STATIC_LIBS_L:INTERNAL=
+PC_GLUT_STATIC_LIBS_OTHER:INTERNAL=
+PC_GLUT_STATIC_LIBS_PATHS:INTERNAL=
+PC_GLUT_VERSION:INTERNAL=
+PC_GLUT_freeglut_INCLUDEDIR:INTERNAL=
+PC_GLUT_freeglut_LIBDIR:INTERNAL=
+PC_GLUT_freeglut_PREFIX:INTERNAL=
+PC_GLUT_freeglut_VERSION:INTERNAL=
+PC_GLUT_glut_INCLUDEDIR:INTERNAL=
+PC_GLUT_glut_LIBDIR:INTERNAL=
+PC_GLUT_glut_PREFIX:INTERNAL=
+PC_GLUT_glut_VERSION:INTERNAL=
 //ADVANCED property for variable: PKG_CONFIG_ARGN
 PKG_CONFIG_ARGN-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: PKG_CONFIG_EXECUTABLE
@@ -1414,6 +1818,12 @@ PKG_FFTW_fftw3_INCLUDEDIR:INTERNAL=
 PKG_FFTW_fftw3_LIBDIR:INTERNAL=
 PKG_FFTW_fftw3_PREFIX:INTERNAL=
 PKG_FFTW_fftw3_VERSION:INTERNAL=
+//ADVANCED property for variable: PNG_LIBRARY_DEBUG
+PNG_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: PNG_LIBRARY_RELEASE
+PNG_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: PNG_PNG_INCLUDE_DIR
+PNG_PNG_INCLUDE_DIR-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: SITE
 SITE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: SPQR_INCLUDES
@@ -1424,10 +1834,22 @@ SPQR_LIBRARIES-ADVANCED:INTERNAL=1
 SUPERLU_INCLUDES-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: SUPERLU_LIBRARIES
 SUPERLU_LIBRARIES-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: TIFF_INCLUDE_DIR
+TIFF_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: TIFF_LIBRARY_DEBUG
+TIFF_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: TIFF_LIBRARY_RELEASE
+TIFF_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: UMFPACK_INCLUDES
 UMFPACK_INCLUDES-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: UMFPACK_LIBRARIES
 UMFPACK_LIBRARIES-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: ZLIB_INCLUDE_DIR
+ZLIB_INCLUDE_DIR-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: ZLIB_LIBRARY_DEBUG
+ZLIB_LIBRARY_DEBUG-ADVANCED:INTERNAL=1
+//ADVANCED property for variable: ZLIB_LIBRARY_RELEASE
+ZLIB_LIBRARY_RELEASE-ADVANCED:INTERNAL=1
 //Components requested for this build tree.
 _Boost_COMPONENTS_SEARCHED:INTERNAL=
 //Last used Boost_INCLUDE_DIR value.
@@ -1439,6 +1861,7 @@ _Boost_USE_MULTITHREADED_LAST:INTERNAL=TRUE
 //CMAKE_INSTALL_PREFIX during last run
 _GNUInstallDirs_LAST_CMAKE_INSTALL_PREFIX:INTERNAL=/usr/local
 __pkg_config_checked_HWLOC:INTERNAL=1
+__pkg_config_checked_PC_GLUT:INTERNAL=1
 __pkg_config_checked_PKG_FFTW:INTERNAL=1
 //Test standard_math_library_linked_to_automatically
 standard_math_library_linked_to_automatically:INTERNAL=1

@@ -4,6 +4,7 @@ project(MyProject LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(CMAKE_EXPORT_COMPILE_COMMANDS ON) # Для работы IntelliSense в VS Code
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5 CACHE STRING "" FORCE)
 
 # 1. ПОДКЛЮЧАЕМ EIGEN (из external/eigen)
 set(EIGEN_BUILD_TESTING OFF CACHE BOOL "Disable Eigen tests" FORCE)
@@ -41,7 +42,7 @@ FetchContent_MakeAvailable(matplotplusplus)
 add_executable(MyProject main.cpp Excel.cpp)
 
 # Флаг для твоего проекта (тоже пригодится, чтобы Excel.cpp видел uint32_t)
-target_compile_options(MyProject PRIVATE -include cstdint)
+target_compile_options(MyProject PRIVATE -Wno-deprecated-declarations)
 
 # Явно указываем заголовочные файлы
 target_include_directories(MyProject PRIVATE

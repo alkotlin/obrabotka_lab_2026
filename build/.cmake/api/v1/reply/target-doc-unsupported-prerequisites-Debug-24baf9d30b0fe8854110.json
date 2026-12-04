@@ -1,0 +1,100 @@
+{
+	"backtrace" : 1,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_custom_target",
+			"add_dependencies"
+		],
+		"files" : 
+		[
+			"external/eigen/doc/CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 90,
+				"parent" : 0
+			},
+			{
+				"command" : 1,
+				"file" : 0,
+				"line" : 102,
+				"parent" : 0
+			}
+		]
+	},
+	"codemodelVersion" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	},
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "unsupported_examples::@1be2c7ad454f752ca163"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "unsupported_snippets::@2d3be07eb43af9ff49ac"
+		}
+	],
+	"id" : "doc-unsupported-prerequisites::@59dec21e55943ead8b39",
+	"name" : "doc-unsupported-prerequisites",
+	"orderDependencies" : 
+	[
+		{
+			"backtrace" : 2,
+			"id" : "unsupported_examples::@1be2c7ad454f752ca163"
+		},
+		{
+			"backtrace" : 2,
+			"id" : "unsupported_snippets::@2d3be07eb43af9ff49ac"
+		}
+	],
+	"paths" : 
+	{
+		"build" : "external/eigen/doc",
+		"source" : "external/eigen/doc"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		},
+		{
+			"name" : "CMake Rules",
+			"sourceIndexes" : 
+			[
+				1
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 1,
+			"isGenerated" : true,
+			"path" : "build/external/eigen/doc/CMakeFiles/doc-unsupported-prerequisites",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/external/eigen/doc/CMakeFiles/doc-unsupported-prerequisites.rule",
+			"sourceGroupIndex" : 1
+		}
+	],
+	"type" : "UTILITY"
+}

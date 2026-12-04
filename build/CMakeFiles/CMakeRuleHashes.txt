@@ -29,3 +29,6 @@ fb934360fe8ff3900e53b4606abc99ae external/eigen/CMakeFiles/NightlyStart
 fc0c31cd8cab6e47a576894814a0379b external/eigen/CMakeFiles/NightlyUpdate
 b916a0524e2b1a4253b0241686fd0f15 external/eigen/CMakeFiles/check
 f17d988a090c5d7933a8a052da435b1d external/eigen/CMakeFiles/uninstall
+e652d95fcfe3f1afbb6377cf2558fc46 external/eigen/doc/CMakeFiles/doc
+b9b3aa3f4c1c8fc53a364f56a9ac98c4 external/eigen/doc/CMakeFiles/doc-eigen-prerequisites
+cd96b92565d420c9a8fc54f4a54accf2 external/eigen/doc/CMakeFiles/doc-unsupported-prerequisites

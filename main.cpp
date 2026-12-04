@@ -1,4 +1,4 @@
-#include "ConsoleUtf8.hpp" // Обязательно первым для правильного вывода ± и ²
+#include "ConsoleUtf8.hpp" //для правильного вывода ± и ²
 #include <iostream>
 #include <vector>
 #include <string>

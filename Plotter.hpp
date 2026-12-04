@@ -22,6 +22,13 @@ namespace LabPlotter {
 
 namespace detail_plot {
 
+inline bool hasPositiveErrors(const std::vector<double>& err, std::size_t expected_size) {
+    return err.size() == expected_size &&
+           std::any_of(err.begin(), err.end(), [](double e) {
+               return std::isfinite(e) && e > 0.0;
+           });
+}
+
 inline void drawPointsWithErrors(
     const std::vector<double>& x,
     const std::vector<double>& y,
@@ -30,18 +37,58 @@ inline void drawPointsWithErrors(
 ) {
     using namespace matplot;
 
-    if (y_err.size() == y.size() &&
-        std::any_of(y_err.begin(), y_err.end(), [](double e) { return e > 0.0; })) {
-        auto eby = errorbar(x, y, y_err, error_bar::type::vertical, "or");
-        eby->marker_size(5).marker_face_color("red").line_style("");
+    const bool has_y_err = hasPositiveErrors(y_err, y.size());
+    const bool has_x_err = hasPositiveErrors(x_err, x.size());
+
+    if (has_y_err) {
+        auto eby = errorbar(x, y, y_err, error_bar::type::vertical);
+        eby->color("red")
+           .marker("o")
+           .marker_size(5)
+           .marker_face_color("red")
+           .line_style("none");
     } else {
-        plot(x, y, "or")->marker_size(5).marker_face_color("red");
+        auto pts = plot(x, y, "o");
+        pts->color("red")
+           .marker("o")
+           .marker_size(5)
+           .marker_face_color("red")
+           .line_style("none");
     }
 
-    if (x_err.size() == x.size() &&
-        std::any_of(x_err.begin(), x_err.end(), [](double e) { return e > 0.0; })) {
-        auto ebx = errorbar(x, y, x_err, error_bar::type::horizontal, "r");
-        ebx->line_style("");
+    if (has_x_err) {
+        hold(on);
+        auto ebx = errorbar(x, y, x_err, error_bar::type::horizontal);
+        ebx->color("red")
+           .marker("none")
+           .line_style("none");
+    }
+}
+
+inline void finalizeFigure(
+    const std::string& plot_title,
+    const std::string& x_name, const std::string& x_unit,
+    const std::string& y_name, const std::string& y_unit,
+    const std::string& curve_label,
+    const std::string& save_filename,
+    bool show_window
+) {
+    using namespace matplot;
+
+    title(plot_title);
+    xlabel(x_name + (x_unit.empty() ? "" : ", " + x_unit));
+    ylabel(y_name + (y_unit.empty() ? "" : ", " + y_unit));
+    grid(on);
+    gca()->minor_grid(true);
+
+    auto leg = legend({curve_label, "Экспериментальные данные (±погрешности)"});
+    leg->location(legend::general_alignment::topleft);
+
+    if (!save_filename.empty()) {
+        save(save_filename);
+    }
+    if (show_window) {
+        show();
     }
 }
 
@@ -58,7 +105,8 @@ inline void plotLinearFitRaw(
     const std::string& y_name, const std::string& y_unit,
     const std::string& unit_a,
     const std::string& plot_title = "Линейная аппроксимация (МНК)",
-    const std::string& save_filename = ""
+    const std::string& save_filename = "",
+    bool show_window = false
 ) {
     using namespace matplot;
     if (x.empty() || y.empty()) return;
@@ -74,23 +122,16 @@ inline void plotLinearFitRaw(
     auto fig = figure(true);
     fig->size(950, 700);
 
-    auto p = plot(x_line, y_line, "-b");
-    p->line_width(2.0);
-    hold(on);
-
     detail_plot::drawPointsWithErrors(x, y, x_err, y_err);
 
-    title(plot_title);
-    xlabel(x_name + (x_unit.empty() ? "" : ", " + x_unit));
-    ylabel(y_name + (y_unit.empty() ? "" : ", " + y_unit));
-    grid(on);
-    gca()->minor_grid(true);
+    hold(on);
+    auto p = plot(x_line, y_line, "-b");
+    p->line_width(2.0);
 
-    auto leg = legend({fit_lbl.str(), "Экспериментальные данные (±погрешности)"});
-    leg->location(legend::general_alignment::topleft);
-
-    if (!save_filename.empty()) save(save_filename);
-    show();
+    detail_plot::finalizeFigure(
+        plot_title, x_name, x_unit, y_name, y_unit,
+        fit_lbl.str(), save_filename, show_window
+    );
 }
 
 template <typename UX, typename UY, std::size_t N>
@@ -100,7 +141,8 @@ void plotLinearFitRows(
     const std::string& x_name, const std::string& x_unit,
     const std::string& y_name, const std::string& y_unit,
     const std::string& plot_title = "Линейная аппроксимация (МНК)",
-    const std::string& save_filename = ""
+    const std::string& save_filename = "",
+    bool show_window = false
 ) {
     using UnitK = typename LinearFitResult<UX, UY>::UnitK;
     std::vector<double> x(N), y(N), x_err(N), y_err(N);
@@ -127,7 +169,7 @@ void plotLinearFitRows(
         b, fit.b.error.in(UY{}),
         lp,
         x_name, x_unit, y_name, y_unit, unit_a,
-        plot_title, save_filename
+        plot_title, save_filename, show_window
     );
 }
 
@@ -143,7 +185,8 @@ inline void plotModelCurve(
     const std::string& y_name, const std::string& y_unit,
     const std::string& plot_title,
     const std::string& save_filename = "",
-    std::size_t num_samples = 200
+    std::size_t num_samples = 200,
+    bool show_window = false
 ) {
     using namespace matplot;
     if (x.empty() || y.empty() || num_samples == 0) return;
@@ -162,7 +205,7 @@ inline void plotModelCurve(
             : 0.0;
         double xi = x_start + t * (x_end - x_start);
         x_grid[i]  = xi;
-        y_curve[i] = model(xi); // вызов operator()(double) у модели
+        y_curve[i] = model(xi);
     }
 
     std::ostringstream lbl;
@@ -180,23 +223,16 @@ inline void plotModelCurve(
     auto fig = figure(true);
     fig->size(950, 700);
 
-    auto p = plot(x_grid, y_curve, "-b");
-    p->line_width(2.0);
-    hold(on);
-
     detail_plot::drawPointsWithErrors(x, y, x_err, y_err);
 
-    title(plot_title);
-    xlabel(x_name + (x_unit.empty() ? "" : ", " + x_unit));
-    ylabel(y_name + (y_unit.empty() ? "" : ", " + y_unit));
-    grid(on);
-    gca()->minor_grid(true);
+    hold(on);
+    auto p = plot(x_grid, y_curve, "-b");
+    p->line_width(2.0);
 
-    auto leg = legend({lbl.str(), "Экспериментальные данные (±погрешности)"});
-    leg->location(legend::general_alignment::topleft);
-
-    if (!save_filename.empty()) save(save_filename);
-    show();
+    detail_plot::finalizeFigure(
+        plot_title, x_name, x_unit, y_name, y_unit,
+        lbl.str(), save_filename, show_window
+    );
 }
 
 } // namespace LabPlotter

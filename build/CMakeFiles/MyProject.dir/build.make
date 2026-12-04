@@ -113,6 +113,12 @@ MyProject: CMakeFiles/MyProject.dir/Excel.cpp.o
 MyProject: CMakeFiles/MyProject.dir/build.make
 MyProject: CMakeFiles/MyProject.dir/compiler_depend.ts
 MyProject: output/libOpenXLSXd.so.0.3.1
+MyProject: _deps/matplotplusplus-build/source/matplot/libmatplot.a
+MyProject: /usr/lib/x86_64-linux-gnu/libz.so
+MyProject: /usr/lib/x86_64-linux-gnu/libpng.so
+MyProject: /usr/lib/x86_64-linux-gnu/libz.so
+MyProject: /usr/lib/x86_64-linux-gnu/libpng.so
+MyProject: _deps/matplotplusplus-build/source/3rd_party/libnodesoup.a
 MyProject: CMakeFiles/MyProject.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable MyProject"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/MyProject.dir/link.txt --verbose=$(VERBOSE)
