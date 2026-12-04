@@ -57442,3 +57442,568 @@ events:
         
       exitCode: 2
 ...
+
+---
+events:
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckSourceCompiles.cmake:104 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/Internal/CheckCompilerFlag.cmake:18 (cmake_check_source_compiles)"
+      - "/usr/share/cmake-4.2/Modules/CheckCXXCompilerFlag.cmake:103 (cmake_check_compiler_flag)"
+      - "external/eigen/CMakeLists.txt:71 (check_cxx_compiler_flag)"
+      - "external/eigen/CMakeLists.txt:88 (ei_add_cxx_compiler_flag)"
+    checks:
+      - "Performing Test COMPILER_SUPPORT_std=cpp03"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+      CMAKE_MODULE_PATH: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/external/eigen/cmake"
+    buildResult:
+      variable: "COMPILER_SUPPORT_std=cpp03"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_33bc4/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_33bc4.dir/build.make CMakeFiles/cmTC_33bc4.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK'
+        Building CXX object CMakeFiles/cmTC_33bc4.dir/src.cxx.o
+        /usr/bin/clang++-21 -DCOMPILER_SUPPORT_std=cpp03  -std=c++03 -MD -MT CMakeFiles/cmTC_33bc4.dir/src.cxx.o -MF CMakeFiles/cmTC_33bc4.dir/src.cxx.o.d -o CMakeFiles/cmTC_33bc4.dir/src.cxx.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK/src.cxx
+        Linking CXX executable cmTC_33bc4
+        /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_33bc4.dir/link.txt --verbose=1
+        /usr/bin/clang++-21 CMakeFiles/cmTC_33bc4.dir/src.cxx.o -o cmTC_33bc4
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK'
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3tmfbK'
+        
+      exitCode: 0
+  -
+    kind: "find-v1"
+    backtrace:
+      - "external/eigen/cmake/FindBLAS.cmake:432 (find_library)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:93 (find_package)"
+      - "/usr/share/cmake-4.2/Modules/CMakeFindDependencyMacro.cmake:125 (__find_dependency_common)"
+      - "external/eigen/cmake/FindLAPACK.cmake:139 (find_dependency)"
+      - "external/eigen/test/CMakeLists.txt:16 (find_package)"
+    mode: "library"
+    variable: "OMP_gomp_LIBRARY"
+    description: "Path to a library."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "gomp"
+    candidate_directories:
+      - "/lib/"
+      - "/lib32/"
+      - "/lib64/"
+      - "/usr/lib/"
+      - "/usr/lib32/"
+      - "/usr/lib64/"
+      - "/usr/lib/gcc/x86_64-linux-gnu/15/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/home/ivankurnikov/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/remote-cli/"
+      - "/home/ivankurnikov/.local/bin/"
+      - "/home/ivankurnikov/miniconda3/bin/"
+      - "/home/ivankurnikov/miniconda3/condabin/"
+      - "/usr/local/sbin/"
+      - "/usr/local/bin/"
+      - "/usr/sbin/"
+      - "/usr/bin/"
+      - "/sbin/"
+      - "/bin/"
+      - "/usr/games/"
+      - "/usr/local/games/"
+      - "/usr/lib/wsl/lib/"
+      - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common/"
+      - "/mnt/c/WINDOWS/system32/"
+      - "/mnt/c/WINDOWS/"
+      - "/mnt/c/WINDOWS/System32/Wbem/"
+      - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0/"
+      - "/mnt/c/WINDOWS/System32/OpenSSH/"
+      - "/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn/"
+      - "/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn/"
+      - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit/"
+      - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool/"
+      - "/mnt/c/Program Files/WSL/"
+      - "/mnt/c/Program Files/Go/bin/"
+      - "/mnt/c/Program Files/Sunshine/"
+      - "/mnt/c/Program Files/Sunshine/tools/"
+      - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Python/Launcher/"
+      - "/mnt/c/Users/ivankurnikov/AppData/Local/Microsoft/WindowsApps/"
+      - "/mnt/c/maing/mingw64/bin/"
+      - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/MiKTeX/miktex/bin/x64/"
+      - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Obsidian/"
+      - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Microsoft VS Code/bin/"
+      - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Ollama/"
+      - "/mnt/c/Users/ivankurnikov/go/bin/"
+      - "/mnt/c/Users/ivankurnikov/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin/"
+      - "/mnt/c/mingw64/bin/"
+      - "/snap/bin/"
+      - "/usr/local/go/bin/"
+      - "/home/ivankurnikov/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand/"
+      - "/home/ivankurnikov/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/copilot-shim/"
+      - "/usr/local/lib/x86_64-linux-gnu/"
+      - "/usr/local/lib/"
+      - "/usr/local/"
+      - "/usr/lib/x86_64-linux-gnu/"
+      - "/usr/lib/"
+      - "/usr/"
+      - "/lib/x86_64-linux-gnu/"
+      - "/lib/"
+      - "/usr/X11R6/lib/x86_64-linux-gnu/"
+      - "/usr/X11R6/lib/"
+      - "/usr/X11R6/"
+      - "/usr/pkg/lib/x86_64-linux-gnu/"
+      - "/usr/pkg/lib/"
+      - "/usr/pkg/"
+      - "/opt/lib/x86_64-linux-gnu/"
+      - "/opt/lib/"
+      - "/opt/"
+      - "/usr/lib/X11/"
+    searched_directories:
+      - "/lib/"
+      - "/lib32/"
+      - "/lib64/"
+      - "/usr/lib/"
+      - "/usr/lib32/"
+      - "/usr/lib64/"
+    found: "/usr/lib/gcc/x86_64-linux-gnu/15/libgomp.so"
+    search_context:
+      ENV{PATH}:
+        - "/home/ivankurnikov/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/remote-cli"
+        - "/home/ivankurnikov/.local/bin"
+        - "/home/ivankurnikov/.local/bin"
+        - "/home/ivankurnikov/miniconda3/bin"
+        - "/home/ivankurnikov/miniconda3/condabin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0"
+        - "/mnt/c/WINDOWS/System32/OpenSSH"
+        - "/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn"
+        - "/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn"
+        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/mnt/c/Program Files/WSL"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Sunshine"
+        - "/mnt/c/Program Files/Sunshine/tools"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Python/Launcher"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/maing/mingw64/bin"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/MiKTeX/miktex/bin/x64"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Obsidian"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Ollama"
+        - "/mnt/c/Users/ivankurnikov/go/bin"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin"
+        - "/mnt/c/mingw64/bin"
+        - "/snap/bin"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/usr/local/go/bin"
+        - "/home/ivankurnikov/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/ivankurnikov/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/copilot-shim"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/usr/local/go/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+      CMAKE_SYSTEM_LIBRARY_PATH:
+        - "/usr/lib/X11"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindCUDA.cmake:841 (find_program)"
+      - "external/eigen/unsupported/test/CMakeLists.txt:293 (find_package)"
+    mode: "program"
+    variable: "CUDA_TOOLKIT_ROOT_DIR_NVCC"
+    description: "Toolkit location."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "nvcc"
+      - "nvcc.exe"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "/home/ivankurnikov/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/remote-cli"
+        - "/home/ivankurnikov/.local/bin"
+        - "/home/ivankurnikov/.local/bin"
+        - "/home/ivankurnikov/miniconda3/bin"
+        - "/home/ivankurnikov/miniconda3/condabin"
+        - "/usr/local/sbin"
+        - "/usr/local/bin"
+        - "/usr/sbin"
+        - "/usr/bin"
+        - "/sbin"
+        - "/bin"
+        - "/usr/games"
+        - "/usr/local/games"
+        - "/usr/lib/wsl/lib"
+        - "/mnt/c/Program Files (x86)/NVIDIA Corporation/PhysX/Common"
+        - "/mnt/c/WINDOWS/system32"
+        - "/mnt/c/WINDOWS"
+        - "/mnt/c/WINDOWS/System32/Wbem"
+        - "/mnt/c/WINDOWS/System32/WindowsPowerShell/v1.0"
+        - "/mnt/c/WINDOWS/System32/OpenSSH"
+        - "/mnt/c/Program Files/Microsoft SQL Server/170/Tools/Binn"
+        - "/mnt/c/Program Files/Microsoft SQL Server/Client SDK/ODBC/170/Tools/Binn"
+        - "/mnt/c/Program Files (x86)/Windows Kits/10/Windows Performance Toolkit"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/mnt/c/Program Files/WSL"
+        - "/mnt/c/Program Files/Go/bin"
+        - "/mnt/c/Program Files/Sunshine"
+        - "/mnt/c/Program Files/Sunshine/tools"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Python/Launcher"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Microsoft/WindowsApps"
+        - "/mnt/c/maing/mingw64/bin"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/MiKTeX/miktex/bin/x64"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Obsidian"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Microsoft VS Code/bin"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Programs/Ollama"
+        - "/mnt/c/Users/ivankurnikov/go/bin"
+        - "/mnt/c/Users/ivankurnikov/AppData/Local/Microsoft/WinGet/Packages/BrechtSanders.WinLibs.POSIX.UCRT_Microsoft.Winget.Source_8wekyb3d8bbwe/mingw64/bin"
+        - "/mnt/c/mingw64/bin"
+        - "/snap/bin"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/usr/local/go/bin"
+        - "/home/ivankurnikov/.vscode-server/data/User/globalStorage/github.copilot-chat/debugCommand"
+        - "/home/ivankurnikov/.vscode-server/bin/661626d0e72f97806550790a98fb87116c9db825/bin/copilot-shim"
+        - "/mnt/c/Program Files/picotool-2.3.0-x86_64-lin/picotool"
+        - "/usr/local/go/bin"
+      CMAKE_INSTALL_PREFIX: "/usr/local"
+      CMAKE_SYSTEM_PREFIX_PATH:
+        - "/usr/local"
+        - "/usr"
+        - "/"
+        - "/usr"
+        - "/usr/local"
+        - "/usr/X11R6"
+        - "/usr/pkg"
+        - "/opt"
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_fopenmplibomp"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a18ba/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_a18ba.dir/build.make CMakeFiles/cmTC_a18ba.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC'
+        Building C object CMakeFiles/cmTC_a18ba.dir/OpenMPTryFlag.c.o
+        /usr/bin/clang-21   -fopenmp=libomp -MD -MT CMakeFiles/cmTC_a18ba.dir/OpenMPTryFlag.c.o -MF CMakeFiles/cmTC_a18ba.dir/OpenMPTryFlag.c.o.d -o CMakeFiles/cmTC_a18ba.dir/OpenMPTryFlag.c.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC/OpenMPTryFlag.c
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC/OpenMPTryFlag.c:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_a18ba.dir/build.make:82: CMakeFiles/cmTC_a18ba.dir/OpenMPTryFlag.c.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC'
+        gmake[1]: *** [Makefile:134: cmTC_a18ba/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-XKlaiC'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_fopenmplibiomp5"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_23c5a/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_23c5a.dir/build.make CMakeFiles/cmTC_23c5a.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M'
+        Building C object CMakeFiles/cmTC_23c5a.dir/OpenMPTryFlag.c.o
+        /usr/bin/clang-21   -fopenmp=libiomp5 -MD -MT CMakeFiles/cmTC_23c5a.dir/OpenMPTryFlag.c.o -MF CMakeFiles/cmTC_23c5a.dir/OpenMPTryFlag.c.o.d -o CMakeFiles/cmTC_23c5a.dir/OpenMPTryFlag.c.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M/OpenMPTryFlag.c
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M/OpenMPTryFlag.c:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_23c5a.dir/build.make:82: CMakeFiles/cmTC_23c5a.dir/OpenMPTryFlag.c.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M'
+        gmake[1]: *** [Makefile:134: cmTC_23c5a/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-3f6L4M'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e6f08/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_e6f08.dir/build.make CMakeFiles/cmTC_e6f08.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV'
+        Building C object CMakeFiles/cmTC_e6f08.dir/OpenMPTryFlag.c.o
+        /usr/bin/clang-21   -fopenmp -MD -MT CMakeFiles/cmTC_e6f08.dir/OpenMPTryFlag.c.o -MF CMakeFiles/cmTC_e6f08.dir/OpenMPTryFlag.c.o.d -o CMakeFiles/cmTC_e6f08.dir/OpenMPTryFlag.c.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV/OpenMPTryFlag.c
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV/OpenMPTryFlag.c:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_e6f08.dir/build.make:82: CMakeFiles/cmTC_e6f08.dir/OpenMPTryFlag.c.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV'
+        gmake[1]: *** [Makefile:134: cmTC_e6f08/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-RCfflV'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting C OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_C_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_C_Xclang fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_2e96f/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_2e96f.dir/build.make CMakeFiles/cmTC_2e96f.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a'
+        Building C object CMakeFiles/cmTC_2e96f.dir/OpenMPTryFlag.c.o
+        /usr/bin/clang-21   -Xclang -fopenmp -MD -MT CMakeFiles/cmTC_2e96f.dir/OpenMPTryFlag.c.o -MF CMakeFiles/cmTC_2e96f.dir/OpenMPTryFlag.c.o.d -o CMakeFiles/cmTC_2e96f.dir/OpenMPTryFlag.c.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a/OpenMPTryFlag.c
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a/OpenMPTryFlag.c:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_2e96f.dir/build.make:82: CMakeFiles/cmTC_2e96f.dir/OpenMPTryFlag.c.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a'
+        gmake[1]: *** [Makefile:134: cmTC_2e96f/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-niuI5a'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmplibomp"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_25e45/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_25e45.dir/build.make CMakeFiles/cmTC_25e45.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g'
+        Building CXX object CMakeFiles/cmTC_25e45.dir/OpenMPTryFlag.cpp.o
+        /usr/bin/clang++-21   -fopenmp=libomp -MD -MT CMakeFiles/cmTC_25e45.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles/cmTC_25e45.dir/OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_25e45.dir/OpenMPTryFlag.cpp.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g/OpenMPTryFlag.cpp
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g/OpenMPTryFlag.cpp:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_25e45.dir/build.make:82: CMakeFiles/cmTC_25e45.dir/OpenMPTryFlag.cpp.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g'
+        gmake[1]: *** [Makefile:134: cmTC_25e45/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-akfd5g'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmplibiomp5"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ecf12/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_ecf12.dir/build.make CMakeFiles/cmTC_ecf12.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O'
+        Building CXX object CMakeFiles/cmTC_ecf12.dir/OpenMPTryFlag.cpp.o
+        /usr/bin/clang++-21   -fopenmp=libiomp5 -MD -MT CMakeFiles/cmTC_ecf12.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles/cmTC_ecf12.dir/OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_ecf12.dir/OpenMPTryFlag.cpp.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O/OpenMPTryFlag.cpp
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O/OpenMPTryFlag.cpp:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_ecf12.dir/build.make:82: CMakeFiles/cmTC_ecf12.dir/OpenMPTryFlag.cpp.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O'
+        gmake[1]: *** [Makefile:134: cmTC_ecf12/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-s2HK0O'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_68b9b/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_68b9b.dir/build.make CMakeFiles/cmTC_68b9b.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX'
+        Building CXX object CMakeFiles/cmTC_68b9b.dir/OpenMPTryFlag.cpp.o
+        /usr/bin/clang++-21   -fopenmp -MD -MT CMakeFiles/cmTC_68b9b.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles/cmTC_68b9b.dir/OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_68b9b.dir/OpenMPTryFlag.cpp.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX/OpenMPTryFlag.cpp
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX/OpenMPTryFlag.cpp:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_68b9b.dir/build.make:82: CMakeFiles/cmTC_68b9b.dir/OpenMPTryFlag.cpp.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX'
+        gmake[1]: *** [Makefile:134: cmTC_68b9b/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-5Ia5BX'
+        
+      exitCode: 2
+  -
+    kind: "try_compile-v1"
+    backtrace:
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:333 (try_compile)"
+      - "/usr/share/cmake-4.2/Modules/FindOpenMP.cmake:640 (_OPENMP_GET_FLAGS)"
+      - "external/least-squares-cpp/CMakeLists.txt:25 (find_package)"
+    description: "Detecting CXX OpenMP compiler info"
+    directories:
+      source: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8"
+      binary: "/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8"
+    cmakeVariables:
+      CMAKE_CXX_COMPILER_CLANG_SCAN_DEPS: "/usr/bin/clang-scan-deps-21"
+      CMAKE_CXX_FLAGS: ""
+      CMAKE_EXE_LINKER_FLAGS: ""
+    buildResult:
+      variable: "OpenMP_COMPILE_RESULT_CXX_Xclang fopenmp"
+      cached: true
+      stdout: |
+        Change Dir: '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8'
+        
+        Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_70282/fast
+        gmake[1]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8'
+        /usr/bin/gmake  -f CMakeFiles/cmTC_70282.dir/build.make CMakeFiles/cmTC_70282.dir/build
+        gmake[2]: Entering directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8'
+        Building CXX object CMakeFiles/cmTC_70282.dir/OpenMPTryFlag.cpp.o
+        /usr/bin/clang++-21   -Xclang -fopenmp -MD -MT CMakeFiles/cmTC_70282.dir/OpenMPTryFlag.cpp.o -MF CMakeFiles/cmTC_70282.dir/OpenMPTryFlag.cpp.o.d -o CMakeFiles/cmTC_70282.dir/OpenMPTryFlag.cpp.o -c /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8/OpenMPTryFlag.cpp
+        /home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8/OpenMPTryFlag.cpp:2:10: fatal error: 'omp.h' file not found
+            2 | #include <omp.h>
+              |          ^~~~~~~
+        1 error generated.
+        gmake[2]: *** [CMakeFiles/cmTC_70282.dir/build.make:82: CMakeFiles/cmTC_70282.dir/OpenMPTryFlag.cpp.o] Error 1
+        gmake[2]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8'
+        gmake[1]: *** [Makefile:134: cmTC_70282/fast] Error 2
+        gmake[1]: Leaving directory '/home/ivankurnikov/Vault/Personal/ProgAndCode/cpp-cource2026/phys_laba/obrabotka_lab_2026/build/CMakeFiles/CMakeScratch/TryCompile-Ukw7I8'
+        
+      exitCode: 2
+...
