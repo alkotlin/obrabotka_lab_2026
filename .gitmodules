@@ -1,9 +1,9 @@
 [submodule "external/OpenXLSX"]
 	path = external/OpenXLSX
 	url = https://github.com/troldal/OpenXLSX.git
-[submodule "external/eigen"]
-	path = external/eigen
-	url = https://gitlab.com/libeigen/eigen.git
 [submodule "external/least-squares-cpp"]
 	path = external/least-squares-cpp
 	url = https://github.com/Rookfighter/least-squares-cpp.git
+[submodule "external/eigen"]
+	path = external/eigen
+	url = https://github.com/eigenteam/eigen-git-mirror.git
