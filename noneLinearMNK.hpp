@@ -1,16 +1,15 @@
 #include <iostream>
 #include <vector>
 #include <Eigen/Dense>
-#include <lsqcpp/lsqcpp.hpp> // Подключаем саму библиотеку
+#include <lsqcpp/lsqcpp.hpp> // библиотека для вычислеия всего 
 
 // 1. Опишем функцию ошибки как функтор (структуру с operator()).
 struct ExponentialError {
-    // Говорим библиотеке, что мы НЕ вычисляем якобиан вручную,
-    // она сделает это сама через конечные разности.
+    // вычисляла странным способом через матрицы якоби , но я выбираю численно приближать в ручную 
     static constexpr bool ComputesJacobian = false;
 
     // Данные, которые мы хотим аппроксимировать.
-    const std::vector<double>& x_data;
+    const std::vector<double>& x_data; // имеем доступ к данным но не меняем 
     const std::vector<double>& y_data;
 
     ExponentialError(const std::vector<double>& x, const std::vector<double>& y)
